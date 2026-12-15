@@ -46,6 +46,11 @@ export default [
     languageOptions: { globals: { ...globals.node } },
     rules: { "no-undef": "off" },
   },
+  // Research tooling runs under Node on the owner's machine.
+  {
+    files: ["research/**/*.js"],
+    languageOptions: { globals: { ...globals.node } },
+  },
   {
     files: ["*.config.js"],
     languageOptions: { globals: { ...globals.node } },

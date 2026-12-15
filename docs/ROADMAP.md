@@ -202,3 +202,35 @@ same plants, offline-first.
 
 - [x] `CLAUDE.md` and `README.md` describe the current architecture. The
       backlog that used to live in `CLAUDE.md` is gone; this file is the list.
+
+## Phase 7: Species references and climate
+
+Published data about each species, tied to sources that can be checked, and
+weather for Rosario. Reference data never writes the observed side or the
+owner's notes; it reaches the spec only when the owner adopts a value.
+
+- [x] Reference library outside the app (`research/`): one file per species,
+      every claim with a verbatim quote and its source, and a verifier that
+      fetches each source and checks the page, the plant name, the quote and
+      the numbers. Data without a field yet is kept as `candidate.<name>`.
+- [ ] Pilot: three or four contrasting species from the terrace, then a
+      report of which candidate fields are worth adding (flowering and
+      fruiting windows, fertilising calendar, pruning style, flower frost
+      damage...) and which free-text fields should become structured. Model
+      changes are decided from that report, one at a time, with a migration
+      that keeps old backups importable when a field changes meaning.
+- [ ] Frost and heat warnings in "Needs attention": `/api/weather` serves an
+      Open-Meteo forecast for fixed city-centre coordinates (no coordinates
+      from the client), cached; the app keeps the last forecast locally for
+      offline use. Warn when the forecast minimum is within 2 °C of a tree's
+      `minTempC`, or the maximum reaches its `maxTempC`.
+- [ ] References in the app: a synced `reference:` document per species,
+      imported from a file that holds only references, shown beside the spec
+      in the tree detail with an "adopt" action per field, and offered when a
+      new tree's scientific name matches.
+- [ ] Chill hours so far this winter (hours below 7.2 °C since May 1) against
+      each tree's requirement.
+- [ ] Terrace thermometer readings (`reading:` documents) to learn the
+      offset between the terrace and the forecast grid, which does not see
+      the city's heat island. Until there are readings the offset is 0 and the
+      app says so.
