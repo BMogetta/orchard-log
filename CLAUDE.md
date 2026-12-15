@@ -85,6 +85,7 @@ pnpm preview      # serve the build
 pnpm lint
 pnpm test         # unit and integration tests (Vitest)
 pnpm e2e          # browser tests (Playwright), see below
+pnpm research:verify  # check species reference files against their sources
 ```
 
 `pnpm e2e` builds the app as it ships, starts the API locally on a throwaway
@@ -217,6 +218,8 @@ server/                        auth, document store and photo store for the API
 migrations/                    D1 schema
 deploy/                       what the deploy job installs: wrangler only (see Release)
 public/                        favicon.svg + PWA icons
+research/                      species reference library and its source verifier
+                               (see research/README.md); not part of the app yet
 ```
 
 ## Data model (`src/data/`)

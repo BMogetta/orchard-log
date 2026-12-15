@@ -13,6 +13,7 @@
     "test": "TZ=UTC vitest run",
     "test:watch": "TZ=UTC vitest",
     "e2e": "playwright test",
+    "research:verify": "node research/verify.js",
     "lint": "eslint .",
     "format": "prettier --write ."
   },
