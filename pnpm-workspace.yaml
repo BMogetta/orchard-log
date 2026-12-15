@@ -8,3 +8,21 @@ minimumReleaseAge: 10080
 allowBuilds:
   esbuild: true
   workerd: true
+
+# Transitive packages held below a security fix by the lockfile or by a
+# parent's range. Each selector matches only the vulnerable versions, so a
+# parent that moves past them is unaffected. Drop an entry once
+# `pnpm why <name>` shows no version below the fix without it.
+# - uuid: pouchdb-utils pins 8.3.2 and calls only v4(), which 11.x keeps.
+# - glob, minimatch: workbox-build asks for glob 11 and calls only globSync.
+# - node-fetch: not a security fix. pouchdb pins 2.6.9 and wrangler's API
+#   client asks for ^2.6.7, so without this the root reuses 2.6.9 and the
+#   deploy project resolves 2.7.0, and the two would install different code.
+#   Browsers use the built-in fetch, so the app bundle is unaffected.
+overrides:
+  cross-spawn@>=7.0.0 <7.1.1: ^7.1.2
+  glob@<14.0.6: ^14.0.8
+  minimatch@>=7.0.0 <11.0.8: ^11.0.11
+  node-fetch@>=2.6.7 <2.7.0: 2.7.0
+  terser@>=5.0.0 <5.51.3: ^5.51.4
+  uuid@>=8.0.0 <11.1.1: ^11.1.1

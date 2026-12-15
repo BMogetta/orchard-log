@@ -56,18 +56,58 @@ describe("deploy project", () => {
     expect(importers.get(".:")).toContain(`specifier: ${deploy.dependencies.wrangler}\n`);
   });
 
-  it.each(["packages", "snapshots"])(
-    "installs only what the root project installs (%s)",
-    (name) => {
-      const mine = section(deployLock, name);
-      const theirs = section(rootLock, name);
-      expect(mine.size).toBeGreaterThan(0);
-      for (const [key, body] of mine) {
-        expect(theirs.has(key), `${key} is not in the root lockfile`).toBe(true);
-        expect(body, `${key} differs from the root lockfile`).toBe(theirs.get(key));
-      }
+  it("installs only what the root project installs (packages)", () => {
+    const mine = section(deployLock, "packages");
+    const theirs = section(rootLock, "packages");
+    expect(mine.size).toBeGreaterThan(0);
+    for (const [key, body] of mine) {
+      expect(theirs.has(key), `${key} is not in the root lockfile`).toBe(true);
+      expect(body, `${key} differs from the root lockfile`).toBe(theirs.get(key));
     }
-  );
+  });
+
+  it("installs only what the root project installs (snapshots)", () => {
+    // A package with an optional peer that is installed is recorded with that
+    // peer in its key, its dependents' entries and its optionalDependencies.
+    // The root project installs vitest and the deploy project does not, so
+    // wrangler's packages that accept vitest as an optional peer only link it
+    // in the root. Only those vitest links are removed, and only from the
+    // root side; the deploy entry is compared as written.
+    const withoutVitest = (text) => {
+      let out = text;
+      for (let at = out.indexOf("(vitest@"); at !== -1; at = out.indexOf("(vitest@")) {
+        let depth = 0;
+        let end = at;
+        do {
+          if (out[end] === "(") depth++;
+          else if (out[end] === ")") depth--;
+          end++;
+        } while (depth > 0 && end < out.length);
+        out = out.slice(0, at) + out.slice(end);
+      }
+      return out.replace(
+        /^ {4}optionalDependencies:\n((?: {6}.*\n)*)/m,
+        (block, lines) => {
+          const kept = lines
+            .split("\n")
+            .filter((line) => line && !/^ {6}vitest:/.test(line));
+          return kept.length ? `    optionalDependencies:\n${kept.join("\n")}\n` : "";
+        }
+      );
+    };
+    const theirs = new Map();
+    for (const [key, body] of section(rootLock, "snapshots")) {
+      const bare = withoutVitest(key);
+      theirs.set(bare, [...(theirs.get(bare) ?? []), withoutVitest(body)]);
+    }
+
+    const mine = section(deployLock, "snapshots");
+    expect(mine.size).toBeGreaterThan(0);
+    for (const [key, body] of mine) {
+      expect(theirs.has(key), `${key} is not in the root lockfile`).toBe(true);
+      expect(theirs.get(key), `${key} differs from the root lockfile`).toContain(body);
+    }
+  });
 
   it("takes every package from the registry, with a checksum", () => {
     for (const [key, body] of section(deployLock, "packages")) {
