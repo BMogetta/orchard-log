@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/BMogetta/orchard-log/compare/v1.1.0...v1.1.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** clear known vulnerabilities and update the toolchain ([#35](https://github.com/BMogetta/orchard-log/issues/35)) ([722bcd5](https://github.com/BMogetta/orchard-log/commit/722bcd5555f8c8b140608e5c4ec2269a2b088029))
+
 ## [1.1.0](https://github.com/BMogetta/orchard-log/compare/v1.0.0...v1.1.0) (2026-11-22)
 
 
