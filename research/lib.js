@@ -64,6 +64,57 @@ const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 const SOURCE_ID = /^[a-z0-9][a-z0-9-]{0,63}$/;
 const MAX_QUOTE = 600;
 const MAX_TEXT_VALUE = 2000;
+// A common name: one to four words of letters. Short words only as
+// connectors ("guayabo del país"), at least one word of five letters or
+// more, and no generic word that could stand for any plant.
+const COMMON_NAME_SHAPE = /^\p{L}+(?:[ '-]\p{L}+){0,3}$/u;
+const NAME_CONNECTORS = new Set([
+  "de",
+  "del",
+  "da",
+  "do",
+  "das",
+  "dos",
+  "la",
+  "el",
+  "of",
+  "the",
+]);
+const GENERIC_WORDS = new Set([
+  "with",
+  "plant",
+  "plants",
+  "tree",
+  "trees",
+  "fruit",
+  "fruits",
+  "bush",
+  "shrub",
+  "flower",
+  "species",
+  "planta",
+  "plantas",
+  "árbol",
+  "arbol",
+  "árboles",
+  "fruta",
+  "frutas",
+  "frutal",
+  "frutales",
+  "flor",
+  "especie",
+  "árvore",
+  "arvore",
+  "fruteira",
+  "pianta",
+]);
+function commonNameOk(name) {
+  if (typeof name !== "string" || !COMMON_NAME_SHAPE.test(name)) return false;
+  const words = name.toLowerCase().split(/[ '-]/);
+  if (words.some((w) => GENERIC_WORDS.has(w))) return false;
+  if (words.some((w) => w.length < 4 && !NAME_CONNECTORS.has(w))) return false;
+  return words.some((w) => w.length >= 5);
+}
 
 // A binomial, optionally an infraspecific rank or a hybrid ("Rubus ursinus
 // × idaeus", "Citrus × limon").
@@ -98,6 +149,9 @@ export const TRUSTED_SOURCES = [
   "www.ctahr.hawaii.edu/oc/freepubs/",
   "extension.umn.edu",
   "extension.oregonstate.edu",
+  "ask.ifas.ufl.edu/publication/", // where EDIS publications now redirect
+  "ask.ifas.ufl.edu/en/publication/",
+  "citrusvariety.ucr.edu", // UC Riverside Citrus Variety Collection
   // Argentina and the region
   "inta.gob.ar",
   "repositorio.inta.gob.ar",
@@ -105,6 +159,9 @@ export const TRUSTED_SOURCES = [
   "embrapa.br",
   "ainfo.cnptia.embrapa.br",
   "alice.cnptia.embrapa.br",
+  "infoteca.cnptia.embrapa.br",
+  "apct.sede.embrapa.br", // Pesquisa Agropecuária Brasileira, Embrapa's journal
+  "agrocienciauruguay.uy", // Agrociencia Uruguay, Udelar and INIA
   // Government and international
   "fao.org",
   "openknowledge.fao.org",
@@ -161,13 +218,15 @@ export function urlEchoes(raw, quote) {
   } catch {
     return false;
   }
+  // Separators become spaces before normalising, which drops hyphens
+  // between letters.
   const flat = (text) =>
-    normalizeText(text)
-      .replace(/[-_/+=.,;:'"()]+/g, " ")
+    normalizeText(text.replace(/[-_/+=.,;:'"()]+/g, " "))
       .replace(/\s+/g, " ")
       .trim();
   const address = flat(path);
-  return quoteParts(quote)
+  return quote
+    .split(/\s*(?:\.\.\.|\u2026|\[\.\.\.\])\s*/)
     .map(flat)
     .some((part) => part.length >= 8 && address.includes(part));
 }
@@ -292,12 +351,29 @@ const decodeEntities = (text) =>
         name[1] === "x" || name[1] === "X"
           ? parseInt(name.slice(2), 16)
           : parseInt(name.slice(1), 10);
+      if (Object.hasOwn(WINDOWS_1252, code)) return WINDOWS_1252[code];
       return Number.isFinite(code) && code > 0 && code <= 0x10ffff
         ? String.fromCodePoint(code)
         : " ";
     }
     return ENTITIES[name.toLowerCase()] ?? whole;
   });
+
+// Old pages write Windows-1252 punctuation as numeric entities ("&#150;" for
+// a dash), which are control characters in Unicode.
+const WINDOWS_1252 = {
+  130: "'",
+  132: '"',
+  133: "...",
+  139: "'",
+  145: "'",
+  146: "'",
+  147: '"',
+  148: '"',
+  150: "-",
+  151: "-",
+  155: "'",
+};
 
 const HIDDEN_ELEMENTS = ["script", "style", "noscript", "template"];
 // Inline elements join their text to the neighbours ("<i>C</i>. <i>limon</i>"
@@ -384,22 +460,30 @@ export function htmlToText(html) {
 // Folds the differences that do not change what a text says: case, Unicode
 // forms, typographic dashes and quotes, the ordinal sign used for degrees,
 // soft hyphens, words split across a PDF line break, and runs of whitespace.
-export function normalizeText(text) {
-  return text
+// The same folding with the case kept. `dropHyphens` also removes a hyphen
+// between two letters: PDFs lose it at line breaks ("self-\ncompatible"
+// becomes "selfcompatible"), so a quote that kept it is searched again in a
+// copy of the page without them. Hyphens next to digits (signs, ranges) stay.
+export function normalizeCased(text, { dropHyphens = false } = {}) {
+  let out = text
     .replace(/º/g, "°") // "29º F": the ordinal sign, which NFKC turns into "o"
     .normalize("NFKC")
     .replace(/­/g, "")
     .replace(/⁄/g, "/")
-    .replace(/([a-z])-[ \t]*\r?\n[ \t]*([a-z])/gi, "$1$2")
+    .replace(/([a-z])-[ \t]*\r?\n[ \t]*([a-z])/gi, "$1$2");
+  if (dropHyphens) out = out.replace(/(\p{L})[‐‑-](?=\p{L})/gu, "$1");
+  return out
     .replace(/[‐-―−]/g, "-")
     .replace(/[‘’‚′]/g, "'")
     .replace(/[“”„″]/g, '"')
     .replace(/…/g, "...")
     .replace(/×/g, "x")
     .replace(/\s+/g, " ")
-    .trim()
-    .toLowerCase();
+    .trim();
 }
+
+export const normalizeText = (text, options) =>
+  normalizeCased(text, options).toLowerCase();
 
 // --- Numbers ------------------------------------------------------------------
 
@@ -454,15 +538,32 @@ const WORD_CHAR = /[\p{L}\p{N}]/u;
 const MIN_PART = 15;
 const MAX_GAP = 1000;
 
-// The page text with its numbers located once, for every claim on it.
+// One searchable copy of the page: lowercase text, the same text with its
+// case (for month names and genus capitals; null in the rare case where
+// lowercasing changes the length, so indexes would not line up), and its
+// numbers located once.
+function pageVariant(rawText, dropHyphens) {
+  const cased = normalizeCased(rawText, { dropHyphens });
+  const text = cased.toLowerCase();
+  return {
+    dropHyphens,
+    text,
+    cased: cased.length === text.length ? cased : null,
+    tokens: numberTokens(text),
+  };
+}
+
+// The page as the checks read it: as written, and without hyphens between
+// letters for quotes that only match that way. `text` and `tokens` are the
+// first copy's.
 export function preparePage(rawText) {
-  const text = normalizeText(rawText);
-  return { text, tokens: numberTokens(text) };
+  const variants = [pageVariant(rawText, false), pageVariant(rawText, true)];
+  return { ...variants[0], variants };
 }
 
 // The parts of a quote, split on "..." (an omission). Normalised.
-export const quoteParts = (quote) =>
-  normalizeText(quote)
+export const quoteParts = (quote, options) =>
+  normalizeText(quote, options)
     .split(/\s*(?:\.\.\.|\[\.\.\.\])\s*/)
     .filter(Boolean);
 
@@ -494,18 +595,15 @@ function indexOfClean(page, needle, from) {
   return -1;
 }
 
-// Where each part of the quote sits on the page, or null when it is not
-// there. With omissions every part must be at least 15 characters and follow
-// the previous one within 1000 characters, so "Citrus limon ... -10" cannot
-// stitch a number from anywhere on the page onto the plant's name.
-export function locateQuote(quote, page) {
-  const parts = quoteParts(quote);
+// Where each part of the quote sits on one copy of the page, or null.
+function locateIn(variant, quote) {
+  const parts = quoteParts(quote, { dropHyphens: variant.dropHyphens });
   if (parts.length === 0) return null;
   if (parts.length > 1 && parts.some((p) => p.length < MIN_PART)) return null;
   const spans = [];
   let from = 0;
   for (const [n, part] of parts.entries()) {
-    const at = indexOfClean(page, part, from);
+    const at = indexOfClean(variant, part, from);
     if (at === -1) return null;
     if (n > 0 && at - from > MAX_GAP) return null;
     spans.push([at, at + part.length]);
@@ -514,11 +612,25 @@ export function locateQuote(quote, page) {
   return spans;
 }
 
+// Where the quote sits on the page: { variant, spans }, or null when it is
+// not there. The page as written is tried first, then the copy without
+// hyphens between letters. With omissions every part must be at least 15
+// characters and follow the previous one within 1000 characters, so "Citrus
+// limon ... -10" cannot stitch a number from anywhere on the page onto the
+// plant's name.
+export function locateQuote(quote, page) {
+  for (const variant of page.variants) {
+    const spans = locateIn(variant, quote);
+    if (spans) return { variant, spans };
+  }
+  return null;
+}
+
 export const quoteFound = (quote, page) => locateQuote(quote, page) !== null;
 
 // The page has to be about this plant: its accepted name, a synonym, or the
-// abbreviated form ("C. limon"), as whole words, so "Citrus limon" does not
-// match "Citrus limonia".
+// abbreviated form ("C. limon"), as whole words anywhere on the page, so
+// "Citrus limon" does not match "Citrus limonia".
 export function nameFound(names, page) {
   return names.some((name) => {
     const full = normalizeText(name);
@@ -527,6 +639,60 @@ export function nameFound(names, page) {
     return (
       rest.length > 0 && indexOfClean(page, `${genus[0]}. ${rest.join(" ")}`, 0) !== -1
     );
+  });
+}
+
+// Every whole-word occurrence of `needle` within MAX_GAP characters of the
+// located quote.
+function occurrencesNear(variant, needle, spans) {
+  const first = spans[0][0];
+  const last = spans[spans.length - 1][1];
+  const found = [];
+  for (
+    let at = indexOfClean(variant, needle, Math.max(0, first - MAX_GAP - needle.length));
+    at !== -1 && at <= last + MAX_GAP;
+    at = indexOfClean(variant, needle, at + 1)
+  ) {
+    found.push(at);
+  }
+  return found;
+}
+
+// Many local guides (INTA, Embrapa) only use the common name ("duraznero",
+// "pessegueiro"). A species file lists the common names that mean this plant
+// and nothing else; one of them, singular or plural, identifies the page when
+// it is near the quote. verify.js reports such a claim apart.
+export function commonNameNear(commonNames, located) {
+  const { variant, spans } = located;
+  return commonNames.some((name) => {
+    const word = normalizeText(name, { dropHyphens: variant.dropHyphens });
+    return [word, `${word}s`, `${word}es`].some(
+      (form) => occurrencesNear(variant, form, spans).length > 0
+    );
+  });
+}
+
+// A claim scoped "genus:Citrus" speaks of the whole genus. The page must
+// name the genus near the quote as a botanical name: capitalised and
+// introduced as one ("the genus Citrus", "as espécies de Citrus") or
+// followed by "spp." or "sp.". "Citrus" as an ordinary word does not count.
+const GENUS_INTRO =
+  /(?:genus|g[eêé]nero|species of|especies de|esp[eé]cies de|species in the)\s*$/i;
+export function genusNear(genus, located) {
+  const { variant, spans } = located;
+  if (!variant.cased) return false;
+  const needle = normalizeText(genus);
+  return occurrencesNear(variant, needle, spans).some((at) => {
+    const written = variant.cased.slice(at, at + needle.length);
+    if (
+      written[0] !== written[0].toUpperCase() ||
+      written[0] === written[0].toLowerCase()
+    ) {
+      return false;
+    }
+    const before = variant.cased.slice(Math.max(0, at - 24), at);
+    const after = variant.cased.slice(at + needle.length, at + needle.length + 6);
+    return GENUS_INTRO.test(before) || /^\s+spp?\./.test(after);
   });
 }
 
@@ -560,38 +726,39 @@ const sameNumber = (a, b) => Math.abs(a - b) < 1e-9;
 
 // --- Months ---------------------------------------------------------------------
 
+// Month names in English, Spanish and Portuguese.
 const MONTH_WORDS = [
-  ["january", "enero"],
-  ["february", "febrero"],
-  ["march", "marzo"],
+  ["january", "enero", "janeiro"],
+  ["february", "febrero", "fevereiro"],
+  ["march", "marzo", "março"],
   ["april", "abril"],
-  ["mayo"],
-  ["june", "junio"],
-  ["july", "julio"],
+  ["mayo", "maio"],
+  ["june", "junio", "junho"],
+  ["july", "julio", "julho"],
   ["august", "agosto"],
-  ["september", "septiembre", "setiembre"],
-  ["october", "octubre"],
-  ["november", "noviembre"],
-  ["december", "diciembre"],
+  ["september", "septiembre", "setiembre", "setembro"],
+  ["october", "octubre", "outubro"],
+  ["november", "noviembre", "novembro"],
+  ["december", "diciembre", "dezembro"],
 ];
-// Short forms in English and Spanish, and "May". They are also ordinary words
-// ("plants may flower", "Mar del Plata"), so they only count when capitalised
-// and written like a month: abbreviated with a period, next to another month
-// or a day number, or ending the text.
+// Short forms. Those that are also ordinary words ("may", "mar", "set",
+// "out", "ago", "dez", "mai") are homographs and count only when the page
+// writes them like a month; the others always count.
 const MONTH_SHORT = [
   ["jan", "ene"],
-  ["feb"],
+  ["feb", "fev"],
   ["mar"],
   ["apr", "abr"],
-  ["may"],
+  ["may", "mai"],
   ["jun"],
   ["jul"],
   ["aug", "ago"],
   ["sep", "sept", "set"],
-  ["oct"],
+  ["oct", "out"],
   ["nov"],
-  ["dec", "dic"],
+  ["dec", "dic", "dez"],
 ];
+const HOMOGRAPHS = new Set(["may", "mar", "set", "out", "ago", "dez", "mai"]);
 const SPAN_WORDS = new Set([
   "to",
   "through",
@@ -602,50 +769,159 @@ const SPAN_WORDS = new Set([
   "a",
   "al",
   "hasta",
+  "até",
 ]);
+// Words that may stand between the first month and the span word: "March
+// and lasted until May", "maio e se estende até". Anything else ends the
+// search, and so do punctuation and numbers, so a span never reaches into
+// the next clause or the next column of a table.
+const SPAN_CONNECTORS = new Set([
+  "and",
+  "lasted",
+  "lasts",
+  "continues",
+  "continuing",
+  "extends",
+  "extending",
+  "y",
+  "se",
+  "extiende",
+  "prolonga",
+  "e",
+  "estende",
+  "prolonga-se",
+]);
+const SPAN_REACH = 4;
+// "between June and October", "entre maio e outubro": "and" joins a span only
+// after one of these, within a few words before the first month.
+const BETWEEN_WORDS = new Set(["between", "entre"]);
+const AND_WORDS = new Set(["and", "y", "e"]);
+// Words that may stand between the span word and the second month without
+// changing which month it is: "to late May", "until the first days of
+// December", "até meados de outubro", "a fines de mayo".
+const SPAN_FILLERS = new Set([
+  "early",
+  "late",
+  "mid",
+  "middle",
+  "end",
+  "beginning",
+  "the",
+  "first",
+  "last",
+  "few",
+  "days",
+  "weeks",
+  "of",
+  "de",
+  "del",
+  "do",
+  "da",
+  "el",
+  "los",
+  "las",
+  "os",
+  "as",
+  "fines",
+  "finales",
+  "fin",
+  "principios",
+  "comienzos",
+  "inicios",
+  "mediados",
+  "meados",
+  "início",
+  "inicio",
+  "fim",
+  "final",
+  "meses",
+  "months",
+]);
+const FILLER_REACH = 4;
+// A day and month written in numbers, as INTA's phenology tables do:
+// "25/08 al 15/09". Both need two digits and nothing may follow, so "1/10
+// inch", "1/100" and "3/10/2021" are not dates.
+const TOKEN =
+  /\p{L}+\.?|(?<![\d/.,])\d{2}\/\d{2}(?![\d/])|\d+(?:[.,/]\d+)*|[-,;:()]|\./gu;
+const NUMERIC_DATE = /^(\d{2})\/(\d{2})$/;
+const PUNCTUATION = new Set([",", ";", ":", "(", ")", "."]);
 
 const fullMonth = (word) =>
   MONTH_WORDS.findIndex((names) => names.includes(word.toLowerCase())) + 1;
 const shortMonth = (word) =>
   MONTH_SHORT.findIndex((names) => names.includes(word.toLowerCase())) + 1;
-const capitalised = (word) => word[0] !== word[0].toLowerCase();
+const capitalised = (word) =>
+  word[0] !== word[0].toLowerCase() && word[0] === word[0].toUpperCase();
 
 // Months a text names, with spans filled in: "from March to June" and
 // "marzo-junio" give 3, 4, 5, 6; "November to February" wraps the year end.
+// Pass the page's own text (case kept) at the quote, not the quote: the
+// case of a homograph ("May" against "may") must be the page's.
 export function monthsIn(text) {
-  const tokens =
-    text
-      .normalize("NFKC")
-      .replace(/[‐-―]/g, "-")
-      .match(/\p{L}+\.?|\d+|-/gu) ?? [];
-  const words = tokens.map((t) => t.replace(/\.$/, ""));
-  const near = (i, test) =>
-    [i - 2, i - 1, i + 1, i + 2].some(
-      (j) => j >= 0 && j < words.length && test(words[j])
-    );
-  const month = words.map((word, i) => {
+  const tokens = text.normalize("NFKC").replace(/[‐-―]/g, "-").match(TOKEN) ?? [];
+  const words = tokens.map((t) => (t === "." ? t : t.replace(/\.$/, "")));
+  const lower = words.map((w) => w.toLowerCase());
+  const isNumber = (i) => /^\d/.test(words[i] ?? "") && !NUMERIC_DATE.test(words[i]);
+  const isStop = (i) => PUNCTUATION.has(words[i]) || isNumber(i);
+
+  // First pass: what is a month on its own.
+  const month = words.map((word) => {
+    const date = word.match(NUMERIC_DATE);
+    if (date) {
+      const [day, m] = [Number(date[1]), Number(date[2])];
+      return day >= 1 && day <= 31 && m >= 1 && m <= 12 ? m : 0;
+    }
     const full = fullMonth(word);
     if (full) return full;
     const short = shortMonth(word);
-    if (!short) return 0;
-    // Next to another month ("ene-mar", "May and June") in any case; alone,
-    // only capitalised and abbreviated, dated, or ending the text.
-    const besideMonth = near(i, (w) => fullMonth(w) || shortMonth(w));
-    const alone =
-      capitalised(word) &&
-      (tokens[i].endsWith(".") ||
-        i === words.length - 1 ||
-        near(i, (w) => /^\d{1,2}$/.test(w)));
-    return besideMonth || alone ? short : 0;
+    return short && !HOMOGRAPHS.has(word.toLowerCase()) ? short : 0;
   });
+  // Second pass: a homograph counts when capitalised and ending a clause
+  // ("Sept.", "in May;"), or when a span word, or "and" after a capital,
+  // joins it to a month.
+  words.forEach((word, i) => {
+    const short = shortMonth(word);
+    if (!short || !HOMOGRAPHS.has(word.toLowerCase())) return;
+    const endsClause =
+      tokens[i].endsWith(".") || i === words.length - 1 || PUNCTUATION.has(words[i + 1]);
+    const joined = [
+      [i - 2, i - 1],
+      [i + 2, i + 1],
+    ].some(
+      ([m, s]) =>
+        month[m] &&
+        (SPAN_WORDS.has(lower[s]) || (capitalised(word) && AND_WORDS.has(lower[s])))
+    );
+    if ((capitalised(word) && endsClause) || joined) month[i] = short;
+  });
+
+  // The month that ends a span after the span word at `j`, skipping fillers.
+  const spanEnd = (j) => {
+    for (let k = j + 1; k <= j + 1 + FILLER_REACH && k < words.length; k++) {
+      if (month[k]) return month[k];
+      if (isStop(k) || !SPAN_FILLERS.has(lower[k])) return 0;
+    }
+    return 0;
+  };
   const months = new Set();
   month.forEach((a, i) => {
     if (!a) return;
     months.add(a);
-    const b = month[i + 2];
-    if (b && SPAN_WORDS.has(words[i + 1]?.toLowerCase())) {
-      for (let m = a; m !== b; m = (m % 12) + 1) months.add(m);
-      months.add(b);
+    const between = [i - 1, i - 2, i - 3, i - 4].some(
+      (j) => j >= 0 && BETWEEN_WORDS.has(lower[j])
+    );
+    for (let j = i + 1; j <= i + SPAN_REACH && j < words.length; j++) {
+      if (month[j] || isStop(j)) break;
+      const spanWord = SPAN_WORDS.has(lower[j]) || (between && AND_WORDS.has(lower[j]));
+      if (spanWord) {
+        const b = spanEnd(j);
+        if (b) {
+          for (let m = a; m !== b; m = (m % 12) + 1) months.add(m);
+          months.add(b);
+        }
+        break;
+      }
+      if (!SPAN_CONNECTORS.has(lower[j])) break;
     }
   });
   return months;
@@ -675,10 +951,17 @@ export function convert(kind, from) {
 // the human review. Assumes a claim that passed validateSpecies.
 export function valueSupported(claim, page) {
   const { value, quote, conversion } = claim;
-  const spans = locateQuote(quote, page);
-  if (!spans) return { ok: false, reason: "the quote is not on the page" };
+  const located = locateQuote(quote, page);
+  if (!located) return { ok: false, reason: "the quote is not on the page" };
+  const { variant, spans } = located;
   const spanNumbers = spans.map(([at, end]) =>
-    page.tokens.filter((t) => t.start >= at && t.end <= end).map((t) => t.value)
+    variant.tokens.filter((t) => t.start >= at && t.end <= end).map((t) => t.value)
+  );
+  // Months are read from the page where the quote sits, with its case.
+  const named = new Set(
+    spans.flatMap(([at, end]) => [
+      ...monthsIn((variant.cased ?? variant.text).slice(at, end)),
+    ])
   );
   const inOnePart = (numbers) =>
     numbers.length === 0 ||
@@ -694,7 +977,6 @@ export function valueSupported(claim, page) {
       .join(",");
     if (want !== got)
       return { ok: false, reason: "months do not match the shifted source months" };
-    const named = monthsIn(quote);
     const missing = conversion.from.months.filter((m) => !named.has(m));
     return missing.length
       ? { ok: false, reason: `source months not in quote: ${missing.join(", ")}` }
@@ -726,7 +1008,6 @@ export function valueSupported(claim, page) {
     };
   }
   if (isMonths(value)) {
-    const named = monthsIn(quote);
     const missing = value.months.filter((m) => !named.has(m));
     if (missing.length)
       return { ok: false, reason: `months not in quote: ${missing.join(", ")}` };
@@ -786,6 +1067,12 @@ export function validateSpecies(data) {
   ) {
     errors.push("synonyms must be a list of botanical names");
   }
+  if (
+    data.commonNames != null &&
+    !(Array.isArray(data.commonNames) && data.commonNames.every(commonNameOk))
+  ) {
+    errors.push("commonNames must be a list of names (letters, spaces, hyphens)");
+  }
   if (!ISO_DATE.test(data.updatedAt ?? "")) errors.push("updatedAt must be YYYY-MM-DD");
 
   const sources = data.sources;
@@ -834,8 +1121,12 @@ export function validateSpecies(data) {
       const problem = valueProblem(claim.field, claim.value);
       if (problem) errors.push(`${at} (${claim.field}): ${problem}`);
     }
-    if (!/^(species|cultivar:[^\n]{1,80})$/.test(claim.scope ?? "")) {
-      errors.push(`${at}: scope must be 'species' or 'cultivar:<name>'`);
+    if (
+      !/^(species|(cultivar|variety|group|genus):[^\n]{1,80})$/.test(claim.scope ?? "")
+    ) {
+      errors.push(
+        `${at}: scope must be 'species' or cultivar:, variety:, group:, genus:<name>`
+      );
     }
     if (!(
       typeof claim.quote === "string" &&
@@ -850,6 +1141,10 @@ export function validateSpecies(data) {
       !Object.hasOwn(sources, claim.source)
     ) {
       errors.push(`${at}: source is not in sources`);
+    }
+    const genusScope = /^genus:(.*)$/.exec(claim.scope ?? "")?.[1];
+    if (genusScope && genusScope !== String(data.acceptedName ?? "").split(" ")[0]) {
+      errors.push(`${at}: scope genus: must name the genus of acceptedName`);
     }
     if (claim.conversion != null) {
       if (typeof claim.conversion !== "object")

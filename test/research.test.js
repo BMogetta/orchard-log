@@ -1,6 +1,9 @@
 // @vitest-environment node
 import { describe, it, expect } from "vitest";
 import {
+  commonNameNear,
+  genusNear,
+  locateQuote,
   htmlToText,
   isPrivateAddress,
   monthsIn,
@@ -470,5 +473,204 @@ describe("species file", () => {
 describe("output", () => {
   it("drops terminal control sequences and bidirectional overrides", () => {
     expect(printable("field\u001b]52;c;aGk=\u0007 ok‮")).toBe("field?]52;c;aGk=? ok?");
+  });
+});
+
+describe("pilot additions", () => {
+  it.each([
+    ["floresce de setembro a novembro", [9, 10, 11]],
+    ["colheita de fevereiro até abril", [2, 3, 4]],
+    ["began in March and lasted until May", [3, 4, 5]],
+    ["plena floración 25/08 al 15/09", [8, 9]],
+    ["fruit 2 3/4 in long", []],
+    ["Out. a dez.", [10, 11, 12]],
+    ["get out of the way", []],
+  ])("reads months in %s", (input, expected) => {
+    expect([...monthsIn(input)].sort((a, b) => a - b)).toEqual(expected);
+  });
+
+  it("does not let a span reach past another month", () => {
+    expect(
+      [...monthsIn("flowers in March, fruit in June until August")].sort((a, b) => a - b)
+    ).toEqual([3, 6, 7, 8]);
+  });
+
+  it("reads Windows-1252 dashes written as entities", () => {
+    expect(text("below freezing &#150; 30 °F")).toBe("below freezing - 30 °f");
+  });
+
+  it("finds a listed common name, singular or plural, near the quote", () => {
+    const near = (names, html, quote) => {
+      const p = page(html);
+      return commonNameNear(names, locateQuote(quote, p));
+    };
+    const q = "florece a fines del invierno";
+    expect(near(["duraznero"], `<p>El duraznero ${q}.</p>`, q)).toBe(true);
+    expect(near(["duraznero"], `<p>Los durazneros: ${q}.</p>`, q)).toBe(true);
+    expect(near(["naranjo"], `<p>el naranjado del cielo ${q}</p>`, q)).toBe(false);
+    expect(near([], `<p>duraznero ${q}</p>`, q)).toBe(false);
+    const far = `<p>Duraznero.</p><p>${"otro texto ".repeat(150)}</p><p>${q}</p>`;
+    expect(near(["duraznero"], far, q)).toBe(false);
+  });
+
+  it("validates common names", () => {
+    expect(
+      validateSpecies({
+        ...validFile(),
+        commonNames: ["duraznero", "pessegueiro", "flat peach"],
+      })
+    ).toEqual([]);
+    for (const bad of [["a"], ["ab c"], [""], ["peach <b>"], "peach", [1]]) {
+      expect(validateSpecies({ ...validFile(), commonNames: bad }).join()).toMatch(
+        /commonNames/
+      );
+    }
+  });
+
+  it("accepts variety and group scopes", () => {
+    for (const scope of ["variety:nucipersica", "group:Blood oranges", "cultivar:Moro"]) {
+      expect(validateSpecies(withClaim({ scope }))).toEqual([]);
+    }
+    expect(validateSpecies(withClaim({ scope: "region:Rosario" })).join()).toMatch(
+      /scope/
+    );
+  });
+
+  it("trusts the new UF/IFAS, UC Riverside and Embrapa addresses", () => {
+    expect(sourceTrusted("https://ask.ifas.ufl.edu/publication/HS1424")).toBe(true);
+    expect(sourceTrusted("https://citrusvariety.ucr.edu/citrus/moro.html")).toBe(true);
+    expect(
+      sourceTrusted(
+        "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1/x.pdf"
+      )
+    ).toBe(true);
+    expect(sourceTrusted("https://ask.ifas.ufl.edu/questions/123")).toBe(false);
+  });
+});
+
+describe("round 3", () => {
+  it.each([
+    ["colheita entre maio e outubro", [5, 6, 7, 8, 9, 10]],
+    ["entre os meses de junho e outubro", [6, 7, 8, 9, 10]],
+    ["cosecha entre marzo y mayo", [3, 4, 5]],
+    ["from early March to late May", [3, 4, 5]],
+    ["from the end of October through the first days of December", [10, 11, 12]],
+    ["se inicia em maio e se estende até meados de outubro", [5, 6, 7, 8, 9, 10]],
+    ["florece en marzo y fructifica en mayo", [3, 5]],
+    ["flowers in March, which leads to fruit in June", [3, 6]],
+  ])("reads months in %s", (input, expected) => {
+    expect([...monthsIn(input)].sort((a, b) => a - b)).toEqual(expected);
+  });
+
+  it("matches words whether or not a PDF kept their hyphen", () => {
+    expect(
+      quoteFound("trees are self-compatible", page("<p>trees are selfcompatible</p>"))
+    ).toBe(true);
+    expect(
+      quoteFound("trees are selfcompatible", page("<p>trees are self-compatible</p>"))
+    ).toBe(true);
+    expect(numbersIn("zones 9b-11 and 10°C-15°C")).toEqual([9, 11, 10, 15]);
+  });
+
+  it("accepts a genus scope and the new trusted hosts", () => {
+    expect(validateSpecies(withClaim({ scope: "genus:Citrus" }))).toEqual([]);
+    expect(sourceTrusted("https://citrusvariety.ucr.edu/crc3830")).toBe(true);
+    expect(sourceTrusted("https://ask.ifas.ufl.edu/en/publication/MG374")).toBe(true);
+    expect(
+      sourceTrusted("https://agrocienciauruguay.uy/index.php/agrociencia/article/view/1")
+    ).toBe(true);
+  });
+});
+
+describe("genus scope", () => {
+  it("finds the genus near the quote only as a botanical name", () => {
+    const near = (html, quote) => {
+      const p = page(html);
+      return genusNear("Citrus", locateQuote(quote, p));
+    };
+    const q = "nitrogen in two or three applications";
+    expect(near(`<p>O gênero Citrus inclui laranjas. Apply ${q}.</p>`, q)).toBe(true);
+    expect(near(`<p>As espécies de Citrus: ${q}.</p>`, q)).toBe(true);
+    expect(near(`<p>Citrus spp. need ${q}.</p>`, q)).toBe(true);
+    expect(near(`<p>Unlike citrus, avocado takes ${q}.</p>`, q)).toBe(false);
+    expect(near(`<p>Citrus trees take ${q}.</p>`, q)).toBe(false);
+  });
+
+  it("must be the genus of the accepted name", () => {
+    expect(validateSpecies(withClaim({ scope: "genus:Prunus" })).join()).toMatch(
+      /genus of acceptedName/
+    );
+    expect(validateSpecies(withClaim({ scope: "genus:Citrus" }))).toEqual([]);
+  });
+});
+
+describe("round 4 review", () => {
+  const monthsOnPage = (html, quote, months) =>
+    valueSupported({ quote, value: { months } }, page(html)).ok;
+
+  it("does not read ordinary words as months", () => {
+    expect([...monthsIn("Trees may set fruit")]).toEqual([]);
+    expect([...monthsIn("set out the plants")]).toEqual([]);
+    expect([...monthsIn("Mar del Plata has mild winters")]).toEqual([]);
+  });
+
+  it("takes the case of a homograph from the page, not from the quote", () => {
+    expect(monthsOnPage("<p>Flower drop may.</p>", "Flower drop May", [5])).toBe(false);
+    expect(monthsOnPage("<p>Flower drop in May.</p>", "Flower drop in May", [5])).toBe(
+      true
+    );
+  });
+
+  it("keeps homographs that a span joins to a month", () => {
+    expect([...monthsIn("cosecha ene-mar")]).toEqual([1, 2, 3]);
+    expect([...monthsIn("Out. a dez.")].sort((a, b) => a - b)).toEqual([10, 11, 12]);
+  });
+
+  it("does not let a span cross a clause, a table column or a number", () => {
+    expect(
+      [...monthsIn("flowering in March, fruit to May")].sort((a, b) => a - b)
+    ).toEqual([3, 5]);
+    expect([...monthsIn("01 al 15/08 13 al 25/11")].sort((a, b) => a - b)).toEqual([
+      8, 11,
+    ]);
+    expect([...monthsIn("25/08 al 15/09")]).toEqual([8, 9]);
+  });
+
+  it("does not read fractions or full dates as day/month", () => {
+    expect([...monthsIn("1/10 inch of mulch")]).toEqual([]);
+    expect([...monthsIn("1/100 of the dose")]).toEqual([]);
+    expect([...monthsIn("planted on 3/10/2021")]).toEqual([]);
+    expect([...monthsIn("1/12 to 1/10 of the area")]).toEqual([]);
+  });
+
+  it("refuses generic or short common names", () => {
+    for (const bad of [
+      ["with"],
+      ["plant"],
+      ["de la"],
+      ["a b c d"],
+      ["fruta de"],
+      ["árbol frutal"],
+    ]) {
+      expect(validateSpecies({ ...validFile(), commonNames: bad }).join()).toMatch(
+        /commonNames/
+      );
+    }
+    expect(
+      validateSpecies({ ...validFile(), commonNames: ["guayabo del país", "loquat"] })
+    ).toEqual([]);
+  });
+
+  it("keeps the echo check on quotes with hyphenated words", () => {
+    expect(
+      urlEchoes(
+        "https://edis.ifas.ufl.edu/x/cold-hardy-to-minus-10",
+        "cold-hardy to minus 10"
+      )
+    ).toBe(true);
+  });
+
+  it("reads a Windows-1252 low quote as an apostrophe, not a comma", () => {
+    expect(numbersIn(htmlToText("killed at 1&#130;5 °C"))).toEqual([1, 5]);
   });
 });

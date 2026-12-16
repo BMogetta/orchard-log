@@ -1,0 +1,843 @@
+{
+  "acceptedName": "Eriobotrya japonica",
+  "authority": "(Thunb.) Lindl.",
+  "backboneAcceptedName": "Rhaphiolepis bibas",
+  "taxonIds": {
+    "gbif": 10786206
+  },
+  "synonyms": ["Rhaphiolepis bibas", "Mespilus japonicus", "Crataegus bibas"],
+  "commonNames": ["loquat", "níspero japonés", "nispero japones", "níspero del Japón"],
+  "updatedAt": "2026-12-15",
+  "sources": {
+    "morton-loquat": {
+      "url": "https://hort.purdue.edu/newcrop/morton/loquat.html",
+      "title": "Loquat",
+      "publisher": "Purdue University (Morton, Fruits of Warm Climates, 1987)",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "edis-hs5": {
+      "url": "https://ask.ifas.ufl.edu/publication/MG050/pdf",
+      "title": "Loquat Growing in the Florida Home Landscape (HS5, revised 2016, reviewed 07/2023)",
+      "publisher": "University of Florida IFAS Extension (EDIS)",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "msstate-p3861": {
+      "url": "https://extension.msstate.edu/publications/growing-loquats-coastal-mississippi",
+      "title": "Growing Loquats in Coastal Mississippi (P3861)",
+      "publisher": "Mississippi State University Extension",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "clemson-hgic1361": {
+      "url": "https://hgic.clemson.edu/factsheet/loquat-eriobotrya-japonica-care-cultivation-growing-guide/",
+      "title": "Loquat (Eriobotrya japonica) Care, Cultivation & Growing Guide (HGIC 1361)",
+      "publisher": "Clemson Cooperative Extension, Home & Garden Information Center",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "ncsu-plants": {
+      "url": "https://plants.ces.ncsu.edu/plants/eriobotrya-japonica/",
+      "title": "Eriobotrya japonica (Extension Gardener Plant Toolbox)",
+      "publisher": "NC State Extension",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "embrapa-nespera": {
+      "url": "https://www.alice.cnptia.embrapa.br/bitstream/doc/945425/1/Nespera2.pdf",
+      "title": "Nêspera",
+      "publisher": "Embrapa (Repositório Alice)",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "embrapa-pio-2010": {
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/879782/1/NesperasinterenxertiaemmarmeleiroJaponesCienciaeAgrotecnologiav35n6p145214572010.pdf",
+      "title": "Enxertia intergenérica de cultivares de nespereira no porta-enxerto de marmeleiro 'Japonês' (Ciência e Agrotecnologia 34(6), 2010)",
+      "publisher": "UFLA, IAC and Embrapa (Repositório Alice)",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "pab-pio-2007": {
+      "url": "https://apct.sede.embrapa.br/pab/en/article/download/7666/4585/24015",
+      "title": "Produção de cultivares de nespereira na região Leste paulista (Pesquisa Agropecuária Brasileira, 2007)",
+      "publisher": "Embrapa, Pesquisa Agropecuária Brasileira",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    }
+  },
+  "claims": [
+    {
+      "field": "referenceNotes",
+      "value": "Native to southeastern China and possibly southern Japan, where it may have been introduced very early.",
+      "scope": "species",
+      "quote": "The loquat is indigenous to southeastern China and possibly southern Japan, though it may have been introduced into Japan in very early times.",
+      "source": "morton-loquat"
+    },
+    {
+      "field": "referenceNotes",
+      "value": "Large subtropical evergreen shrub or small tree in the rose family, native to China.",
+      "scope": "species",
+      "quote": "is a large subtropical evergreen shrub or small tree in the rose family (Rosaceae) that is native to China.",
+      "source": "clemson-hgic1361"
+    },
+    {
+      "field": "sunSpec",
+      "value": "full-sun",
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "In general, loquat trees should be planted in full sun for best growth and fruit production.",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "sunSpec",
+      "value": "full-sun",
+      "scope": "species",
+      "region": "North Carolina, USA",
+      "quote": "Prefers moist, well-drained, loamy soil, full sun but will tolerate partial shade.",
+      "note": "Full sun preferred; partial shade tolerated.",
+      "source": "ncsu-plants"
+    },
+    {
+      "field": "waterSpec",
+      "value": "low",
+      "scope": "species",
+      "region": "Coastal Mississippi, USA",
+      "quote": "Loquat trees do not need a lot of water; in fact, overwatering will hurt the trees. Mature trees need water during extended dry periods and when the fruit is developing.",
+      "note": "Mapped 'do not need a lot of water' to low; the source still asks for water in dry spells and during fruit development. Applies to trees in the ground; a pot dries out much faster.",
+      "source": "msstate-p3861"
+    },
+    {
+      "field": "minTempC",
+      "value": -12.2,
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "Loquat trees are very cold tolerant and may withstand temperatures down to 8° to 10°F.",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 10
+      },
+      "note": "Source gives 8 to 10 °F (-13.3 to -12.2 °C); the warmer end is used. Applies to the tree, not to flowers or fruit.",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "minTempC",
+      "value": -12.2,
+      "scope": "species",
+      "region": "Coastal Mississippi, USA",
+      "quote": "The tree itself is far more tolerant of cold temperatures, as it can survive temperatures down to 10°F, but leaves may suffer damage at this temperature.",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 10
+      },
+      "source": "msstate-p3861",
+      "note": "Survival limit; leaves may be damaged at this temperature."
+    },
+    {
+      "field": "minTempC",
+      "value": -11.1,
+      "scope": "species",
+      "region": "South Carolina, USA",
+      "quote": "Loquat trees are cold hardy to 12 °F, but flowers and developing fruit can be killed when temperatures drop to 27 °F.",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 12
+      },
+      "source": "clemson-hgic1361"
+    },
+    {
+      "field": "minTempC",
+      "value": -11.1,
+      "scope": "species",
+      "quote": "Well-established trees can tolerate a drop in temperature to 12° F (-11.11°C).",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 12
+      },
+      "note": "Well-established trees only.",
+      "source": "morton-loquat"
+    },
+    {
+      "field": "maxTempC",
+      "value": 35,
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "Temperatures above 95°F may negatively affect loquat tree growth.",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 95
+      },
+      "source": "edis-hs5"
+    },
+    {
+      "field": "maxTempC",
+      "value": 35,
+      "scope": "species",
+      "region": "South Carolina, USA",
+      "quote": "Summer temperatures above 95 °F and prolonged periods of limited rainfall may cause leaf scorch, branch dieback, and other heat- and drought-induced injury.",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 95
+      },
+      "source": "clemson-hgic1361",
+      "note": "The source describes injury from heat combined with prolonged periods of limited rainfall."
+    },
+    {
+      "field": "deciduous",
+      "value": "evergreen",
+      "scope": "species",
+      "quote": "Loquat trees are evergreen, have a short trunk, and may reach 20 to 35 ft in height.",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "matureHeightM",
+      "value": 10.7,
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "Loquat trees are evergreen, have a short trunk, and may reach 20 to 35 ft in height.",
+      "conversion": {
+        "kind": "ft_to_m",
+        "from": 35
+      },
+      "note": "Upper end of 20 to 35 ft (6.1 to 10.7 m), unpruned in the ground.",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "matureHeightM",
+      "value": 9.1,
+      "scope": "species",
+      "region": "Coastal Mississippi, USA",
+      "quote": "Unpruned trees can reach heights of 20 or 30 feet, while pruned (topped) trees will stay between 6 and 12 feet tall.",
+      "conversion": {
+        "kind": "ft_to_m",
+        "from": 30
+      },
+      "note": "Unpruned; upper end of 20 or 30 ft.",
+      "source": "msstate-p3861"
+    },
+    {
+      "field": "matureHeightM",
+      "value": 7.6,
+      "scope": "species",
+      "region": "North Carolina, USA",
+      "quote": "Height: 10 ft. 0 in. - 25 ft. 0 in.",
+      "conversion": {
+        "kind": "ft_to_m",
+        "from": 25
+      },
+      "note": "Upper end of 10 to 25 ft.",
+      "source": "ncsu-plants"
+    },
+    {
+      "field": "matureSpreadM",
+      "value": 7.6,
+      "scope": "species",
+      "region": "North Carolina, USA",
+      "quote": "Width: 10 ft. 0 in. - 25 ft. 0 in.",
+      "conversion": {
+        "kind": "ft_to_m",
+        "from": 25
+      },
+      "note": "Upper end of 10 to 25 ft.",
+      "source": "ncsu-plants"
+    },
+    {
+      "field": "soilPhSpec",
+      "value": "slightly-acidic",
+      "scope": "species",
+      "region": "Coastal Mississippi, USA",
+      "quote": "Well-drained soils with slightly acidic pH are necessary for loquat trees.",
+      "source": "msstate-p3861"
+    },
+    {
+      "field": "growthRate",
+      "value": "fast",
+      "scope": "species",
+      "quote": "Growth Rate: Rapid",
+      "note": "'Rapid' mapped to fast.",
+      "source": "ncsu-plants"
+    },
+    {
+      "field": "fertilizerType",
+      "value": "general-npk",
+      "scope": "species",
+      "region": "Coastal Mississippi, USA",
+      "quote": "A common fertilizer such as 6-6-6 will suffice.",
+      "source": "msstate-p3861"
+    },
+    {
+      "field": "fertilizerNotes",
+      "value": "Mature trees: fertilize three times a year, just before bloom, after harvest and in early summer, with a balanced 6-6-6.",
+      "scope": "species",
+      "region": "Coastal Mississippi, USA",
+      "quote": "they should be fertilized three times per year, once just before bloom, once after harvest, and again in early summer. A common fertilizer such as 6-6-6 will suffice.",
+      "source": "msstate-p3861"
+    },
+    {
+      "field": "fertilizerNotes",
+      "value": "Mature trees: 2 to 3 times per year, just before or at bloom (late fall), again in March and once in summer (Florida), with phosphate and potash, e.g. 6-6-6 or 8-3-9.",
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "For mature trees, fertilize trees 2 to 3 times per year. The fertilizer should be applied just before or at bloom, perhaps during late fall, again in March, and once during the summer. The fertilizer mix should also include phosphate (P2O5) and potash (K2O); use a 6-6-6, 8-3-9 or similar material.",
+      "note": "March is a Florida month (late winter / early spring there).",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "fertilizerNotes",
+      "value": "Avoid excess nitrogen: it produces succulent growth that is susceptible to fire blight.",
+      "scope": "species",
+      "quote": "Avoid excessive nitrogen fertilization that encourages succulent, fire blight-susceptible new growth.",
+      "source": "clemson-hgic1361"
+    },
+    {
+      "field": "pruningTiming",
+      "value": "after-fruit",
+      "scope": "species",
+      "quote": "There should be judicious pruning after harvest, otherwise terminal shoots become too numerous and cause a decline in vigor which may result in biennial bearing.",
+      "source": "morton-loquat"
+    },
+    {
+      "field": "pruningNotes",
+      "value": "Prune lightly after harvest; otherwise too many terminal shoots form, vigor declines and the tree may bear every other year.",
+      "scope": "species",
+      "quote": "There should be judicious pruning after harvest, otherwise terminal shoots become too numerous and cause a decline in vigor which may result in biennial bearing.",
+      "source": "morton-loquat"
+    },
+    {
+      "field": "pruningNotes",
+      "value": "Young trees: tip shoots longer than 2 to 3 ft to increase branching. Mature trees can be selectively pruned to stay 6 to 12 ft tall.",
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "During the first 1 to 2 years after planting, prune young trees by tipping shoots in excess of 2 to 3 ft, tipping will increase branching. Trees may be trained to a modified central leader or open center configuration. Mature trees may be selectively pruned to maintain trees at 6 to 12 ft in height.",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "pruningNotes",
+      "value": "Where cold damages the tree, postpone pruning until new shoots emerge, then cut dead and injured wood just above the young growth.",
+      "scope": "species",
+      "region": "South Carolina, USA",
+      "quote": "Cold Weather Care: In growing areas where cold temperatures damage loquats, postpone pruning until new shoots emerge. Remove dead and injured wood by cutting just above the young growth.",
+      "source": "clemson-hgic1361"
+    },
+    {
+      "field": "pollination",
+      "value": "self",
+      "scope": "species",
+      "quote": "Loquats are self-compatible, meaning one single tree can produce fruit, but as with many fruiting trees, cross-pollination improves the number, size, and quality of fruit.",
+      "note": "Self-fruitful; cross-pollination improves set and size.",
+      "source": "msstate-p3861"
+    },
+    {
+      "field": "pollination",
+      "value": "self",
+      "scope": "species",
+      "quote": "they are considered selfcompatible, cross pollination by another cultivar, seedling, or selection improves fruit set, size, and production.",
+      "source": "edis-hs5",
+      "note": "The PDF text joins 'self-compatible' across a line break as 'selfcompatible'."
+    },
+    {
+      "field": "fruitingSeason",
+      "value": "Late winter and spring (Florida: February through May).",
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "Loquat season in Florida is during the late winter and spring (February through May).",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "fruitingSeason",
+      "value": "July to September (Brazil).",
+      "scope": "species",
+      "region": "Brazil",
+      "quote": "No Brasil, outro fator importante é a época de maturação de seus frutos, entre os meses de julho a setembro",
+      "source": "embrapa-pio-2010"
+    },
+    {
+      "field": "fruitingSeason",
+      "value": "Harvests from May to October, with three ripening peaks a year (Jundiaí, São Paulo).",
+      "scope": "species",
+      "region": "Brazil (Jundiaí, São Paulo)",
+      "quote": "As colheitas foram realizadas entre maio e outubro, tendo-se considerado os três picos anuais de maturação dos frutos.",
+      "source": "pab-pio-2007"
+    },
+    {
+      "field": "candidate.floweringMonths",
+      "value": {
+        "months": [4, 5, 6, 7, 8, 9]
+      },
+      "scope": "species",
+      "region": "Brazil (São Paulo)",
+      "quote": "uma vez que em abril (outono), as plantas se encontram no início da florada e com, praticamente, paralisação do crescimento vegetativo; já, em julho (inverno), as plantas se encontram em pleno florescimento, desenvolvimento e produção simultânea, já que as nespereiras apresentam três floradas subsequentes, concentrando-se entre os meses de maio a setembro.",
+      "note": "Flowering starts in April (autumn) and is concentrated May to September in three successive flushes, so flowering, fruit development and harvest overlap in winter.",
+      "source": "embrapa-pio-2010"
+    },
+    {
+      "field": "candidate.floweringSeasonText",
+      "value": "Fall and early winter.",
+      "scope": "species",
+      "region": "Coastal Mississippi, USA",
+      "quote": "Flowering occurs in the fall and early winter.",
+      "note": "No months given; in Rosario that is roughly April to July.",
+      "source": "msstate-p3861"
+    },
+    {
+      "field": "candidate.floweringSeasonText",
+      "value": "Blooms in the fall, fruits in early spring.",
+      "scope": "species",
+      "quote": "Generally, the loquat tree blooms in the fall and fruits in early spring.",
+      "source": "morton-loquat"
+    },
+    {
+      "field": "candidate.floweringsPerYear",
+      "value": "three successive flowerings",
+      "scope": "species",
+      "region": "Brazil (São Paulo)",
+      "quote": "já que as nespereiras apresentam três floradas subsequentes, concentrando-se entre os meses de maio a setembro.",
+      "source": "embrapa-pio-2010"
+    },
+    {
+      "field": "candidate.floweringsPerYear",
+      "value": "2 or 3 times a year in tropical climates",
+      "scope": "species",
+      "region": "Tropical climates",
+      "quote": "However, in tropical climates, the tree may flower 2 or 3 times a year beginning in July and set fruit mainly from the second flowering.",
+      "note": "Fruit sets mainly from the second flowering.",
+      "source": "morton-loquat"
+    },
+    {
+      "field": "candidate.fruitingMonths",
+      "value": {
+        "months": [5, 6, 7, 8, 9, 10]
+      },
+      "scope": "species",
+      "region": "Brazil (Jundiaí, São Paulo)",
+      "quote": "As colheitas foram realizadas entre maio e outubro, tendo-se considerado os três picos anuais de maturação dos frutos.",
+      "source": "pab-pio-2007"
+    },
+    {
+      "field": "candidate.fruitingMonths",
+      "value": {
+        "months": [7, 8, 9]
+      },
+      "scope": "species",
+      "region": "Brazil",
+      "quote": "No Brasil, outro fator importante é a época de maturação de seus frutos, entre os meses de julho a setembro",
+      "source": "embrapa-pio-2010"
+    },
+    {
+      "field": "candidate.fruitingMonths",
+      "value": {
+        "months": [5, 6, 7, 8, 9, 10, 11]
+      },
+      "scope": "species",
+      "region": "Brazil",
+      "quote": "Os frutos são colhidos no período de maio a novembro.",
+      "source": "embrapa-nespera"
+    },
+    {
+      "field": "candidate.fruitingMonths",
+      "value": {
+        "months": [5, 6, 7, 8, 9, 10]
+      },
+      "scope": "species",
+      "region": "Brazil",
+      "quote": "In Brazil, the harvesting extends from May to October.",
+      "source": "morton-loquat"
+    },
+    {
+      "field": "candidate.fruitingMonths",
+      "value": {
+        "months": [8, 9, 10, 11]
+      },
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "Loquat season in Florida is during the late winter and spring (February through May).",
+      "conversion": {
+        "kind": "hemisphere_shift",
+        "from": {
+          "months": [2, 3, 4, 5]
+        }
+      },
+      "source": "edis-hs5"
+    },
+    {
+      "field": "candidate.fruitingMonths",
+      "value": {
+        "months": [9, 10, 11]
+      },
+      "scope": "species",
+      "region": "Israel",
+      "quote": "in Israel, the crop ripens from March to May",
+      "conversion": {
+        "kind": "hemisphere_shift",
+        "from": {
+          "months": [3, 4, 5]
+        }
+      },
+      "source": "morton-loquat"
+    },
+    {
+      "field": "candidate.fruitingMonths",
+      "value": {
+        "months": [10, 11]
+      },
+      "scope": "species",
+      "region": "South Carolina, USA",
+      "quote": "The ripe yellow to orange plum-like loquat fruits ripen in April and May.",
+      "conversion": {
+        "kind": "hemisphere_shift",
+        "from": {
+          "months": [4, 5]
+        }
+      },
+      "source": "clemson-hgic1361"
+    },
+    {
+      "field": "candidate.flowerToRipeDays",
+      "value": 90,
+      "scope": "species",
+      "quote": "Loquats reach maturity in 90 days from full flower opening.",
+      "source": "morton-loquat"
+    },
+    {
+      "field": "candidate.flowerToRipeDays",
+      "value": "four to five months from fertilization",
+      "scope": "species",
+      "region": "South Carolina, USA",
+      "quote": "After fertilization, fruit takes four to five months before ripening in the spring.",
+      "source": "clemson-hgic1361"
+    },
+    {
+      "field": "candidate.flowerKillTempC",
+      "value": -2.8,
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "However, the flowers and fruit are killed by temperatures below 27°F.",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 27
+      },
+      "source": "edis-hs5"
+    },
+    {
+      "field": "candidate.flowerKillTempC",
+      "value": -2.8,
+      "scope": "species",
+      "region": "Coastal Mississippi, USA",
+      "quote": "Temperatures below 27°F can kill both flowers and fruit.",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 27
+      },
+      "source": "msstate-p3861"
+    },
+    {
+      "field": "candidate.flowerKillTempC",
+      "value": -2.8,
+      "scope": "species",
+      "region": "South Carolina, USA",
+      "quote": "Loquat trees are cold hardy to 12 °F, but flowers and developing fruit can be killed when temperatures drop to 27 °F.",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 27
+      },
+      "source": "clemson-hgic1361"
+    },
+    {
+      "field": "candidate.flowerKillTempC",
+      "value": -2.2,
+      "scope": "species",
+      "region": "North Carolina, USA",
+      "quote": "If the temperature falls below 28 degrees F, blooms or fruit likely will not survive.",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 28
+      },
+      "source": "ncsu-plants"
+    },
+    {
+      "field": "candidate.flowerKillTempC",
+      "value": -3,
+      "scope": "species",
+      "region": "Japan",
+      "quote": "In Japan, the killing temperature for the flower bud is 19.4°F (7°C); for the mature flower, 26.6°F (-3°C).",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 26.6
+      },
+      "note": "Open (mature) flower.",
+      "source": "morton-loquat"
+    },
+    {
+      "field": "candidate.flowerBudKillTempC",
+      "value": -7,
+      "scope": "species",
+      "region": "Japan",
+      "quote": "In Japan, the killing temperature for the flower bud is 19.4°F (7°C); for the mature flower, 26.6°F (-3°C).",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 19.4
+      },
+      "note": "The page prints '(7°C)', a missing minus sign: 19.4 °F is -7 °C. Closed buds are hardier than open flowers.",
+      "source": "morton-loquat"
+    },
+    {
+      "field": "candidate.fruitInjuryTempC",
+      "value": -2.8,
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "However, the flowers and fruit are killed by temperatures below 27°F.",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 27
+      },
+      "source": "edis-hs5"
+    },
+    {
+      "field": "candidate.fruitInjuryTempC",
+      "value": -2.8,
+      "scope": "species",
+      "region": "Coastal Mississippi, USA",
+      "quote": "Temperatures below 27°F can kill both flowers and fruit.",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 27
+      },
+      "source": "msstate-p3861"
+    },
+    {
+      "field": "candidate.fruitInjuryTempC",
+      "value": -3.9,
+      "scope": "species",
+      "quote": "At 25°F (-3.89°C), the seed is killed, causing the fruit to fall.",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 25
+      },
+      "source": "morton-loquat",
+      "note": "The sentence gives no place; the preceding sentence on flower kill temperatures is about Japan."
+    },
+    {
+      "field": "candidate.prunedHeightM",
+      "value": [1.8, 3.7],
+      "scope": "species",
+      "region": "Coastal Mississippi, USA",
+      "quote": "Unpruned trees can reach heights of 20 or 30 feet, while pruned (topped) trees will stay between 6 and 12 feet tall.",
+      "conversion": {
+        "kind": "ft_to_m",
+        "from": [6, 12]
+      },
+      "source": "msstate-p3861"
+    },
+    {
+      "field": "candidate.pruningStyle",
+      "value": "Modified central leader or open center.",
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "Trees may be trained to a modified central leader or open center configuration.",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "candidate.pruningStyle",
+      "value": "Modified central leader (like apples and pears) to increase flowering, or open center to let light into the canopy.",
+      "scope": "species",
+      "region": "South Carolina, USA",
+      "quote": "To increase flower production, train loquats to a modified central leader, similar to apples and pears. Refer to HGIC 1351, Pruning & Training Apple & Pear Trees. Alternatively, consider the open-center system to admit more sunlight inside the canopy.",
+      "source": "clemson-hgic1361"
+    },
+    {
+      "field": "candidate.espalier",
+      "value": "Can be trellised or espaliered against a wall.",
+      "scope": "species",
+      "quote": "It can also be trellised or espaliered against a wall.",
+      "source": "clemson-hgic1361"
+    },
+    {
+      "field": "candidate.fruitThinning",
+      "value": "Thin flowers or fruit to 4 to 10 fruits per terminal; fruit size increases 25% to 100%.",
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "Allow anywhere from 4 to 10 fruits to develop per terminal. Thinning will increase fruit size from 25%-100%.",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "candidate.nitrogenCutoffMonth",
+      "value": {
+        "months": [2]
+      },
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "Do not apply any nitrogen-containing fertilizer after August since this may induce the tree to continue to grow during the winter and therefore reduce flowering in the spring.",
+      "conversion": {
+        "kind": "hemisphere_shift",
+        "from": {
+          "months": [8]
+        }
+      },
+      "note": "Last month for nitrogen in Florida (mature trees, Table 2); later nitrogen keeps the tree growing through winter and reduces flowering.",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "candidate.floweringTrigger",
+      "value": "A stop in vegetative growth before the fall/winter flowering is essential; the exact trigger is not known.",
+      "scope": "species",
+      "quote": "The environmental factor or factors responsible for flower induction are not known, although a cessation of growth prior to the fall/winter flowering is essential.",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "candidate.yearsToFirstFruit",
+      "value": [1, 2],
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "Vegetatively propagated trees generally begin bearing 1 to 2 years after planting.",
+      "note": "Grafted or budded trees, years after planting.",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "candidate.yearsToFirstFruit",
+      "value": [5, 10],
+      "scope": "species",
+      "region": "Coastal Mississippi, USA",
+      "quote": "Expect fruit production to begin when trees are between 5 and 10 years of age.",
+      "note": "Tree age, propagation not stated.",
+      "source": "msstate-p3861"
+    },
+    {
+      "field": "candidate.yearsToFirstFruit",
+      "value": "5 years or less when grafted; 8 to 10 years from seed",
+      "scope": "species",
+      "quote": "Trees that are vegetatively propagated will begin to bear fruit in 5 years or less, as compared to 8 to 10 years in seedling trees.",
+      "source": "morton-loquat"
+    },
+    {
+      "field": "candidate.yearsToFirstFruitSeedling",
+      "value": [6, 8],
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "they do not come true from seed and they have a 6- to 8-year juvenile period before flowering and fruiting.",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "candidate.rootstocks",
+      "value": "Usually loquat seedlings; occasionally Eriobotrya deflexa or Photinia serrulata; quince (Cydonia oblonga) and pyracantha are dwarfing.",
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "Commonly trees are grafted onto loquat seedlings, occasionally on Eriobotrya deflexa, and Photinia serrulata, and may be grafted onto dwarfing rootstocks of quince (Cydonia oblonga Mill.) and pyracantha (Pyracantha spp.).",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "candidate.rootstocks",
+      "value": "Quince and pyracantha can dwarf the tree to under 8 ft (2.5 m); quince tolerates heavier, wetter soils but suckers.",
+      "scope": "species",
+      "quote": "Quince and pyracantha may cause extreme dwarfing-to less than 8 ft (2.5 in). Quince rootstock tolerates heavier and wetter soils than loquat but is apt to put out numerous suckers.",
+      "note": "The page prints '(2.5 in)' for 2.5 m.",
+      "source": "morton-loquat"
+    },
+    {
+      "field": "candidate.rootstocks",
+      "value": "Quince (Cydonia oblonga) is used as a rootstock in Brazil, mainly to reduce tree size.",
+      "scope": "species",
+      "region": "Brazil",
+      "quote": "In Brazil, some pioneer studies were carried out using quince seedlings (Cydonia oblonga Mill.) as rootstock for loquat (Eriobotrya japonica (Thunb.) Lindl.). The main advantage of this intergeneric grafting use is plant size reduction.",
+      "source": "embrapa-pio-2010"
+    },
+    {
+      "field": "candidate.propagation",
+      "value": "Cleft, veneer and whip grafting, or chip, patch and shield budding; cuttings and marcottage are possible but harder.",
+      "scope": "species",
+      "quote": "Loquat may be cleft, veneer, and whip grafted or chip, patch, or shield budded. Propagation by cuttings and marcottage is also possible but more difficult.",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "candidate.commonPests",
+      "value": "Fruit flies and caterpillars on the fruit; borers and aphids on the tree.",
+      "scope": "species",
+      "region": "Coastal Mississippi, USA",
+      "quote": "Loquat fruit insect pests include fruit flies and some caterpillar species. Other insects, such as borers and aphids, may attack the tree itself.",
+      "source": "msstate-p3861"
+    },
+    {
+      "field": "candidate.commonPests",
+      "value": "Caribbean fruit fly and caterpillars on the fruit (bag the panicles); scales, aphids, beetles, weevils, caterpillars and nematodes on leaves and stems.",
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "Loquat fruit are attacked by the Caribbean fruit fly (Anastrepha suspensa) and some caterpillars. Protect fruit from the Caribbean fruit fly by paper bagging the entire fruiting panicle. Leaf and stem pests include various scales, aphids, beetles, weevils, caterpillars, and nematodes.",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "candidate.commonDiseases",
+      "value": "Fire blight (Erwinia amylovora) is the major disease; remove affected branches; excess nitrogen increases susceptibility.",
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "The major disease in Florida is called fire blight (Erwinia amylovora), it kills branches and trees in the US. Treatment of fire blight includes removal (pruning) and disposal of affected branches and application of fungicides. Excessive nitrogen applications increase the susceptibility of loquat trees to fire blight.",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "candidate.fruitDisorders",
+      "value": "Sunburn (purple staining of the skin) on the two leading Brazilian cultivars; growers in Brazil bag the clusters.",
+      "scope": "species",
+      "region": "Brazil",
+      "quote": "In Brazil, the clusters are bagged to eliminate sunburn (purple staining of the skin) to which both of the leading cultivars are susceptible.",
+      "source": "morton-loquat",
+      "note": "Susceptibility is stated for two cultivars, not the whole species."
+    },
+    {
+      "field": "candidate.heatWindSensitivity",
+      "value": "Extreme summer heat hurts the crop; dry, hot winds scorch the leaves.",
+      "scope": "species",
+      "quote": "Extreme summer heat is detrimental to the crop, and dry, hot winds cause leaf scorch.",
+      "note": "Not mapped to windTolerance: the source speaks of hot dry wind, not wind in general.",
+      "source": "morton-loquat"
+    },
+    {
+      "field": "candidate.annualGrowthM",
+      "value": 0.6,
+      "scope": "species",
+      "region": "South Carolina, USA",
+      "quote": "Loquat produces multiple flushes of new wooly leaves and twigs, averaging about 2 feet of growth per year.",
+      "conversion": {
+        "kind": "ft_to_m",
+        "from": 2
+      },
+      "source": "clemson-hgic1361"
+    },
+    {
+      "field": "candidate.soilPhTolerance",
+      "value": "Tolerates alkaline soil.",
+      "scope": "species",
+      "region": "North Carolina, USA",
+      "quote": "Easy to grow, tolerates alkaline soil, drought, fireblight can be a problem.",
+      "source": "ncsu-plants"
+    },
+    {
+      "field": "candidate.waterloggingTolerance",
+      "value": "Not tolerant of flooded soil.",
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "Loquat trees are not tolerant of flooded soil conditions.",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "candidate.overwateringRisk",
+      "value": "Too much water applied too often causes root rot.",
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "Too much water applied too often causes root rot.",
+      "source": "edis-hs5"
+    },
+    {
+      "field": "candidate.ripensAfterPicking",
+      "value": "no",
+      "scope": "species",
+      "quote": "Harvest ripe fruit, as no further ripening will occur after it is picked.",
+      "source": "clemson-hgic1361"
+    },
+    {
+      "field": "candidate.ripeningPeaksPerYear",
+      "value": "three annual ripening peaks",
+      "scope": "species",
+      "region": "Brazil (Jundiaí, São Paulo)",
+      "quote": "As colheitas foram realizadas entre maio e outubro, tendo-se considerado os três picos anuais de maturação dos frutos.",
+      "source": "pab-pio-2007"
+    }
+  ]
+}
