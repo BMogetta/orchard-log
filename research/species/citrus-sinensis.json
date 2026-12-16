@@ -1,0 +1,604 @@
+{
+  "acceptedName": "Citrus sinensis",
+  "authority": "(L.) Osbeck",
+  "backboneAcceptedName": "Citrus aurantium",
+  "taxonIds": {
+    "gbif": 8206387
+  },
+  "synonyms": ["Citrus × sinensis"],
+  "commonNames": [
+    "naranjo dulce",
+    "naranja dulce",
+    "laranjeira doce",
+    "laranja doce",
+    "sweet orange"
+  ],
+  "updatedAt": "2026-12-15",
+  "sources": {
+    "morton-orange": {
+      "url": "https://hort.purdue.edu/newcrop/morton/orange.html",
+      "title": "Orange",
+      "publisher": "Purdue University (Morton, Fruits of Warm Climates, 1987)",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "ifas-hs1500": {
+      "url": "https://journals.flvc.org/edis/article/download/135211/145528",
+      "title": "Blood Oranges in Florida: Facts, Challenges, and Considerations (HS1500)",
+      "publisher": "University of Florida IFAS Extension (EDIS)",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "ncsu-sweet-orange": {
+      "url": "https://plants.ces.ncsu.edu/plants/citrus-x-sinensis/",
+      "title": "Citrus x sinensis (Navel Orange, Orange, Sweet Orange)",
+      "publisher": "North Carolina State Extension Gardener Plant Toolbox",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "rhs-sweet-orange": {
+      "url": "https://www.rhs.org.uk/plants/55274/citrus-sinensis/details",
+      "title": "Citrus sinensis, sweet orange",
+      "publisher": "Royal Horticultural Society",
+      "tier": 2,
+      "accessedAt": "2026-12-15"
+    },
+    "embrapa-doc343": {
+      "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/952707/1/Documento343.pdf",
+      "title": "Tecnologias para Produção de Citros na Propriedade de Base Familiar (Documentos 343)",
+      "publisher": "Embrapa Clima Temperado (Pelotas, RS, Brazil)",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "embrapa-doc362": {
+      "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/969088/1/Documento362comcapa.pdf",
+      "title": "Frutas Cítricas Sanguíneas e de Polpa Vermelha (Documentos 362)",
+      "publisher": "Embrapa Clima Temperado (Pelotas, RS, Brazil)",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "ucr-cvc-moro": {
+      "url": "https://citrusvariety.ucr.edu/crc3811",
+      "title": "Moro blood orange (CRC 3811)",
+      "publisher": "Givaudan Citrus Variety Collection, University of California Riverside",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    }
+  },
+  "claims": [
+    {
+      "field": "referenceNotes",
+      "value": "Unknown in the wild; assumed to have originated in southern China, northeastern India and perhaps southeastern Asia.",
+      "scope": "species",
+      "quote": "The orange is unknown in the wild state; is assumed to have originated in southern China, northeastern India, and perhaps southeastern Asia (formerly Indochina).",
+      "source": "morton-orange"
+    },
+    {
+      "field": "deciduous",
+      "value": "evergreen",
+      "scope": "species",
+      "quote": "There may be faint or conspicuous wings on the petioles of the aromatic, evergreen, alternate, elliptic to ovate, sometimes faintly toothed",
+      "source": "morton-orange"
+    },
+    {
+      "field": "matureHeightM",
+      "value": 7.5,
+      "scope": "species",
+      "quote": "The orange tree, reaching 25 ft (7.5 m) or, with great age, up to 50 ft (15 m), has a rounded crown of slender branches.",
+      "note": "In-ground orchard tree; up to 15 m with great age.",
+      "source": "morton-orange"
+    },
+    {
+      "field": "minTempC",
+      "value": -3.89,
+      "scope": "species",
+      "quote": "Mature, dormant trees have survived 10 hours at temperatures below 25º F (-3.89º C)",
+      "note": "Survival of mature, dormant trees; young trees may be killed by brief frosts (see candidate.youngTreeFrost).",
+      "source": "morton-orange"
+    },
+    {
+      "field": "candidate.fruitInjuryTempC",
+      "value": [-3.33, -1.11],
+      "scope": "species",
+      "quote": "but fruit is damaged by freezing-30º to 26º F",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": [26, 30]
+      },
+      "source": "morton-orange"
+    },
+    {
+      "field": "candidate.youngTreeFrost",
+      "value": "Young trees may be killed outright by even brief frosts.",
+      "scope": "species",
+      "quote": "Young trees may be killed outright by even brief frosts.",
+      "source": "morton-orange"
+    },
+    {
+      "field": "candidate.growingSeasonTempC",
+      "value": [12.78, 37.78],
+      "scope": "species",
+      "quote": "During the growing period, the temperature should range from 55º to 100º F (12.78º-37.78º C).",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": [55, 100]
+      },
+      "source": "morton-orange"
+    },
+    {
+      "field": "candidate.winterRestTempC",
+      "value": [1.67, 10],
+      "scope": "species",
+      "quote": "In the winter dormancy, the ideal temperature range is 35º to 50º F (1.67º-10º C).",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": [35, 50]
+      },
+      "source": "morton-orange"
+    },
+    {
+      "field": "pruningNotes",
+      "value": "Self-forming; no need to shape by early pruning. Remove water sprouts on young and older trees, and branches close to the ground.",
+      "scope": "species",
+      "quote": "Orange trees are self-forming and do not need to be shaped by early pruning. Removal of water sprouts from young and older trees is important. Branches that are lower than 1 ft (30 cm) from the ground should be taken off.",
+      "source": "morton-orange"
+    },
+    {
+      "field": "candidate.pruningStyle",
+      "value": "Self-forming; no formative pruning needed",
+      "scope": "species",
+      "quote": "Orange trees are self-forming and do not need to be shaped by early pruning.",
+      "source": "morton-orange"
+    },
+    {
+      "field": "fertilizerNotes",
+      "value": "Citrus have special nutritional requirements: test the soil for the balance of major and minor elements, and fertilize with N P K very soon after harvesting.",
+      "scope": "species",
+      "quote": "Citrus trees have special nutritional requirements. The soil should be tested to determine the best balance of major and minor elements to be added. In general, orange trees need to be fertilized with N P K very soon after harvesting.",
+      "source": "morton-orange"
+    },
+    {
+      "field": "candidate.fertilizingTiming",
+      "value": "Very soon after harvesting",
+      "scope": "species",
+      "quote": "In general, orange trees need to be fertilized with N P K very soon after harvesting.",
+      "source": "morton-orange"
+    },
+    {
+      "field": "candidate.nitrogenKgPerTreeYear",
+      "value": 0.45,
+      "scope": "species",
+      "region": "California, USA",
+      "quote": "In California, 1 lb (0.45 kg) of nitrogen per tree per year has been found sufficient to maintain high productivity.",
+      "source": "morton-orange"
+    },
+    {
+      "field": "candidate.pollinationNotes",
+      "value": "Blossoms yield very little pollen; growers do not practice artificial pollination.",
+      "scope": "species",
+      "quote": "Orange blossoms yield very little pollen and orange growers do not practice artificial pollination.",
+      "note": "Not mapped to the pollination enum: the source does not say plainly that the tree is self-fertile.",
+      "source": "morton-orange"
+    },
+    {
+      "field": "candidate.irrigationNotes",
+      "value": "Irrigation is usually omitted in the fall to avoid tender new growth that winter cold would damage; useful in a dry spring to prevent wilting; excess irrigation lowers fruit solids.",
+      "scope": "species",
+      "quote": "Ordinarily, it is omitted in the fall in order to avoid the production of tender new growth that would be damaged in winter cold spells. It may be very desirable in the spring dry season to prevent wilting. Excessive irrigation lowers the solids content of the fruit.",
+      "source": "morton-orange"
+    },
+    {
+      "field": "candidate.propagation",
+      "value": "Often comes true from seed (nucellar embryos); cultivars are propagated by budding onto rootstocks.",
+      "scope": "species",
+      "quote": "While the orange will often come true from seed because of nucellar embryos, the common means of assuring the reproduction of cultivars of known quality is by budding onto appropriate rootstocks.",
+      "source": "morton-orange"
+    },
+    {
+      "field": "candidate.rootstocks",
+      "value": "Trifoliate orange (Poncirus trifoliata): reduces growth, cold-tolerant, flourishes on low wet soils, poor in light sand.",
+      "scope": "species",
+      "quote": "Some oranges are budded onto the so-called trifoliate orange (Poncirus trifoliata Raf.) which tends to reduce the growth but is cold-tolerant and able to flourish on low, wet soils. It does poorly in light sand.",
+      "source": "morton-orange"
+    },
+    {
+      "field": "candidate.commonDiseases",
+      "value": "Citrus canker",
+      "scope": "species",
+      "region": "Argentina",
+      "quote": "Canker is common in various countries including India, the Philippines, the Middle East, parts of Africa and in Brazil and Argentina.",
+      "source": "morton-orange"
+    },
+    {
+      "field": "candidate.pigmentation",
+      "value": "Red coloration rarely develops in Florida except during periods of cold weather.",
+      "scope": "group:Blood oranges",
+      "region": "Florida, USA",
+      "quote": "They are grown very little in Florida where the red coloration rarely develops except during periods of cold weather.",
+      "source": "morton-orange"
+    },
+    {
+      "field": "sunSpec",
+      "value": "full-sun",
+      "scope": "group:Blood oranges",
+      "quote": "They need full sun exposure to produce the best fruit color and flavor.",
+      "source": "ifas-hs1500"
+    },
+    {
+      "field": "candidate.minDirectSunHours",
+      "value": [6, 8],
+      "scope": "group:Blood oranges",
+      "quote": "Blood oranges require at least 6 to 8 hours of direct sunlight per day to thrive.",
+      "source": "ifas-hs1500"
+    },
+    {
+      "field": "minTempC",
+      "value": -4,
+      "scope": "group:Blood oranges",
+      "region": "Florida, USA",
+      "quote": "Blood orange trees can suffer from cold damage if exposed to temperatures below 25°F (-4°C).",
+      "note": "Threshold for cold damage, not survival; young trees can be killed by a few hours of exposure.",
+      "source": "ifas-hs1500"
+    },
+    {
+      "field": "maxTempC",
+      "value": 40,
+      "scope": "group:Blood oranges",
+      "quote": "Trees can tolerate temperatures up to 104°F (40°C) but may experience heat stress and reduced fruit quality if exposed to prolonged high temperatures.",
+      "source": "ifas-hs1500"
+    },
+    {
+      "field": "soilPhSpec",
+      "value": "slightly-acidic",
+      "scope": "group:Blood oranges",
+      "quote": "Blood oranges need well-drained soil that does not retain water and has a slightly acidic to neutral pH.",
+      "note": "Source says slightly acidic to neutral.",
+      "source": "ifas-hs1500"
+    },
+    {
+      "field": "candidate.colorDevelopmentTempC",
+      "value": [8, 15],
+      "scope": "group:Blood oranges",
+      "quote": "Blood oranges develop their red flesh color best at temperatures between 46°F and 59°F (8°C to 15°C).",
+      "source": "ifas-hs1500"
+    },
+    {
+      "field": "candidate.colorDevelopmentDays",
+      "value": [15, 30],
+      "scope": "group:Blood oranges",
+      "quote": "They need about 15 to 30 days in this temperature range to achieve their maximum red color.",
+      "source": "ifas-hs1500"
+    },
+    {
+      "field": "candidate.colorClimate",
+      "value": "Best color where long, hot, dry summers are followed by cool winter nights.",
+      "scope": "group:Blood oranges",
+      "quote": "Blood oranges develop their best color in areas where long, hot, and dry summers are followed by cool nights in winter.",
+      "source": "ifas-hs1500"
+    },
+    {
+      "field": "candidate.colorClimate",
+      "value": "Needs a wide day/night temperature range for high anthocyanin in the flesh.",
+      "scope": "group:Blood oranges",
+      "quote": "Additionally, blood oranges need a wide day/night temperature range to develop high anthocyanin levels in the flesh.",
+      "source": "ifas-hs1500"
+    },
+    {
+      "field": "fruitingSeason",
+      "value": "Winter: harvest from December in Florida, depending on cultivar and climate.",
+      "scope": "group:Blood oranges",
+      "region": "Florida, USA",
+      "quote": "Generally, blood oranges can be harvested in December in Florida, depending on the cultivar and the climate.",
+      "source": "ifas-hs1500"
+    },
+    {
+      "field": "candidate.harvestStartMonths",
+      "value": {
+        "months": [6]
+      },
+      "scope": "group:Blood oranges",
+      "region": "Florida, USA",
+      "quote": "Generally, blood oranges can be harvested in December in Florida, depending on the cultivar and the climate.",
+      "conversion": {
+        "kind": "hemisphere_shift",
+        "from": {
+          "months": [12]
+        }
+      },
+      "note": "Start of harvest (December in Florida), not the whole season; it varies by cultivar and climate.",
+      "source": "ifas-hs1500"
+    },
+    {
+      "field": "candidate.rootstocks",
+      "value": "For blood orange color: Cleopatra mandarin increased anthocyanin; Swingle citrumelo and Volkamer lemon gave the lowest.",
+      "scope": "group:Blood oranges",
+      "region": "Spain",
+      "quote": "Among these, fruit from trees on Swingle citrumelo and Volkamer lemon exhibited the lowest levels of anthocyanin, while fruit from trees grown on Cleopatra mandarin rootstock showed an increase in anthocyanin.",
+      "note": "Study on 'Moro' and 'Tarocco Rosso' grown in Spain (Morales et al. 2021), as summarised by UF/IFAS.",
+      "source": "ifas-hs1500"
+    },
+    {
+      "field": "fruitingSeason",
+      "value": "Earliest to harvest among the commercial blood oranges.",
+      "scope": "cultivar:Moro",
+      "quote": "'Moro' cultivars are the earliest to harvest among the commercial blood oranges.",
+      "source": "ifas-hs1500"
+    },
+    {
+      "field": "candidate.vigour",
+      "value": "Medium size and strength, wide round canopy, high yield.",
+      "scope": "cultivar:Moro",
+      "quote": "The tree grows to a medium size and strength, with a wide and round canopy and a high yield.",
+      "source": "ifas-hs1500"
+    },
+    {
+      "field": "candidate.pigmentation",
+      "value": "Flesh colors red early and strongly (medium to dark); peel may show little or no red.",
+      "scope": "cultivar:Moro",
+      "quote": "'Moro' is unique in that the flesh develops a red color early and strongly, from medium to dark, while the peel may have little to no red color.",
+      "source": "ifas-hs1500"
+    },
+    {
+      "field": "sunSpec",
+      "value": "full-sun",
+      "scope": "species",
+      "quote": "The sweet orange requires direct sunlight.",
+      "source": "ncsu-sweet-orange"
+    },
+    {
+      "field": "candidate.soilPhRange",
+      "value": [5, 6],
+      "scope": "species",
+      "quote": "It prefers a pH of 5 - 6 but will tolerate a neutral or alkaline range as well.",
+      "source": "ncsu-sweet-orange"
+    },
+    {
+      "field": "waterSpec",
+      "value": "moderate",
+      "scope": "species",
+      "quote": "It is drought tolerant but flourishes when kept moist. Do not overwater.",
+      "note": "Judgement: drought tolerant, best kept moist, not overwatered.",
+      "source": "ncsu-sweet-orange"
+    },
+    {
+      "field": "pruningTiming",
+      "value": "after-fruit",
+      "scope": "species",
+      "quote": "It is recommended that all pruning occur after the fruit has ripened.",
+      "source": "ncsu-sweet-orange"
+    },
+    {
+      "field": "pruningNotes",
+      "value": "Flowers and fruit come on new wood; prune only after the fruit has ripened so future fruit is not cut off.",
+      "scope": "species",
+      "quote": "Flowering and fruiting on sweet orange trees occurs on new wood and you don't want to cut flowers that are your future fruits. It is recommended that all pruning occur after the fruit has ripened.",
+      "source": "ncsu-sweet-orange"
+    },
+    {
+      "field": "growthRate",
+      "value": "medium",
+      "scope": "species",
+      "quote": "Growth Rate: Medium",
+      "source": "ncsu-sweet-orange"
+    },
+    {
+      "field": "matureHeightM",
+      "value": 9.14,
+      "scope": "species",
+      "quote": "Sweet orange is an evergreen tree in the Rutaceae family that grows up to 30 feet tall in tropical, sub-tropical climates",
+      "conversion": {
+        "kind": "ft_to_m",
+        "from": 30
+      },
+      "source": "ncsu-sweet-orange"
+    },
+    {
+      "field": "candidate.containerSuitability",
+      "value": "Can be grown in a container; in cooler zones overwinter it indoors.",
+      "scope": "species",
+      "quote": "It is not cold hardy so in cooler zones it can be grown in a container that can be overwintered indoors.",
+      "source": "ncsu-sweet-orange"
+    },
+    {
+      "field": "candidate.repottingNotes",
+      "value": "Dislikes root disturbance; take great care when moving potted trees to larger containers.",
+      "scope": "species",
+      "quote": "Sweet orange dislikes root disturbance so it should be placed in its permanent location outside when young. If growing them in pots, great care must be taken when moving them to larger containers.",
+      "source": "ncsu-sweet-orange"
+    },
+    {
+      "field": "candidate.hardinessZonesUsda",
+      "value": "USDA zones 9a to 11b",
+      "scope": "species",
+      "quote": "USDA Plant Hardiness Zone: 9a, 9b, 10a, 10b, 11a, 11b",
+      "source": "ncsu-sweet-orange"
+    },
+    {
+      "field": "candidate.commonPests",
+      "value": "Citrus rust mite, citrus snow scale, purple scale, Florida red scale, mealybugs, whiteflies, aphids, fruit flies.",
+      "scope": "species",
+      "region": "United States",
+      "quote": "There are many insects which could affect sweet orange. They include citrus rust mite, citrus snow scale, purple scale, Florida red scale, mealybugs, whiteflies, aphids, and fruit flies.",
+      "source": "ncsu-sweet-orange"
+    },
+    {
+      "field": "candidate.commonDiseases",
+      "value": "Greasy spot, stem-end rot, sweet orange scab, citrus canker, citrus greening (HLB).",
+      "scope": "species",
+      "region": "United States",
+      "quote": "Diseases include greasy spot, stem-end rot, sweet orange scab, citrus canker, and citrus greening disease.",
+      "source": "ncsu-sweet-orange"
+    },
+    {
+      "field": "sunSpec",
+      "value": "full-sun",
+      "scope": "species",
+      "region": "United Kingdom (container, under glass)",
+      "quote": "Position Full sun",
+      "source": "rhs-sweet-orange"
+    },
+    {
+      "field": "matureHeightM",
+      "value": 4,
+      "scope": "species",
+      "region": "United Kingdom (container, under glass)",
+      "quote": "Max Height 2.5-4 metres",
+      "note": "Container plant in a UK conservatory.",
+      "source": "rhs-sweet-orange"
+    },
+    {
+      "field": "matureSpreadM",
+      "value": 1.5,
+      "scope": "species",
+      "region": "United Kingdom (container, under glass)",
+      "quote": "Max Spread 1-1.5 metres",
+      "note": "Container plant in a UK conservatory.",
+      "source": "rhs-sweet-orange"
+    },
+    {
+      "field": "candidate.rhsHardiness",
+      "value": "H2: tolerant of low temperatures but not of being frozen (UK band 1 to 5 °C minimum)",
+      "scope": "species",
+      "region": "United Kingdom (container, under glass)",
+      "quote": "H2: tolerant of low temperatures, but not surviving being frozen (1 to 5)",
+      "note": "The quote is the page's legend for rating H2, which is the rating the page gives this plant. A UK band for growing under glass, not a measured tolerance.",
+      "source": "rhs-sweet-orange"
+    },
+    {
+      "field": "fertilizerType",
+      "value": "citrus-blend",
+      "scope": "species",
+      "region": "United Kingdom (container, under glass)",
+      "quote": "Apply fertilisers formulated for citrus, throughout the year, following the manufacturer's instructions",
+      "source": "rhs-sweet-orange"
+    },
+    {
+      "field": "candidate.fertilizingMonths",
+      "value": "Throughout the year",
+      "scope": "species",
+      "region": "United Kingdom (container, under glass)",
+      "quote": "Apply fertilisers formulated for citrus, throughout the year, following the manufacturer's instructions",
+      "source": "rhs-sweet-orange"
+    },
+    {
+      "field": "candidate.wateringNotes",
+      "value": "In growth (spring and summer) water freely and mist daily; water sparingly in winter.",
+      "scope": "species",
+      "region": "United Kingdom (container, under glass)",
+      "quote": "In growth during spring and summer, water freely, and mist daily. Apply fertilisers formulated for citrus, throughout the year, following the manufacturer's instructions; water sparingly in winter.",
+      "source": "rhs-sweet-orange"
+    },
+    {
+      "field": "candidate.containerSuitability",
+      "value": "Container of peat-free, loam-based potting compost with added grit, full light, shade from hot sun.",
+      "scope": "species",
+      "region": "United Kingdom (container, under glass)",
+      "quote": "Grow as a conservatory or greenhouse plant, in a container of peat-free, loam-based potting compost with added grit, in full light, with shade from hot sun.",
+      "source": "rhs-sweet-orange"
+    },
+    {
+      "field": "candidate.propagation",
+      "value": "Semi-ripe cuttings in summer or layering in early spring; seed at 16 °C in spring does not come true to type.",
+      "scope": "species",
+      "region": "United Kingdom (container, under glass)",
+      "quote": "Propagate by semi-ripe cuttings in summer, or layer in early spring. Sow seed at 16°C in spring; seedlings do not come true to type",
+      "source": "rhs-sweet-orange"
+    },
+    {
+      "field": "candidate.timeToMaturityYears",
+      "value": [10, 20],
+      "scope": "species",
+      "region": "United Kingdom (container, under glass)",
+      "quote": "Time to Maturity 10–20 years",
+      "source": "rhs-sweet-orange"
+    },
+    {
+      "field": "candidate.commonPests",
+      "value": "Scale insects, mealybugs, glasshouse red spider mite.",
+      "scope": "species",
+      "region": "United Kingdom (container, under glass)",
+      "quote": "May be susceptible to scale insects, mealybugs and glasshouse red spider mite",
+      "source": "rhs-sweet-orange"
+    },
+    {
+      "field": "fruitingSeason",
+      "value": "December to February at Riverside (northern hemisphere).",
+      "scope": "cultivar:Moro",
+      "region": "Riverside, California, USA",
+      "quote": "Season of ripeness at Riverside December to February",
+      "source": "ucr-cvc-moro"
+    },
+    {
+      "field": "candidate.fruitingMonths",
+      "value": {
+        "months": [6, 7, 8]
+      },
+      "scope": "cultivar:Moro",
+      "region": "Riverside, California, USA",
+      "quote": "Season of ripeness at Riverside December to February",
+      "conversion": {
+        "kind": "hemisphere_shift",
+        "from": {
+          "months": [12, 1, 2]
+        }
+      },
+      "source": "ucr-cvc-moro"
+    },
+    {
+      "field": "candidate.vigour",
+      "value": "Moderate vigor and size; round, somewhat spreading habit.",
+      "scope": "cultivar:Moro",
+      "region": "Riverside, California, USA",
+      "quote": "The tree is of moderate vigor and size with a round and somewhat spreading growth habit.",
+      "source": "ucr-cvc-moro"
+    },
+    {
+      "field": "candidate.pigmentation",
+      "value": "Most highly colored of the blood oranges (anthocyanin in flesh and rind blush).",
+      "scope": "cultivar:Moro",
+      "region": "Riverside, California, USA",
+      "quote": "Moro is the most highly-colored of the blood oranges, owing its distinctive flesh color and rind blush to the presence of anthocyanin, the same pigment that colors purple grapes.",
+      "source": "ucr-cvc-moro"
+    },
+    {
+      "field": "candidate.pigmentation",
+      "value": "Color and flavor develop best in the warm inland valleys.",
+      "scope": "cultivar:Moro",
+      "region": "Riverside, California, USA",
+      "quote": "The color and flavor develop best in the warm inland valleys.",
+      "source": "ucr-cvc-moro"
+    },
+    {
+      "field": "candidate.fruitHangTime",
+      "value": "Holds well on the tree but develops an off-flavor if held too long.",
+      "scope": "cultivar:Moro",
+      "region": "Riverside, California, USA",
+      "quote": "The fruit holds well on the tree, but develops an off-flavor if held too long.",
+      "source": "ucr-cvc-moro"
+    },
+    {
+      "field": "candidate.floweringNotes",
+      "value": "Citrus flower and fruit on the current season's shoots, that is, the spring flush.",
+      "scope": "genus:Citrus",
+      "region": "Rio Grande do Sul, Brazil",
+      "quote": "As espécies de Citrus florescem e frutificam nos ramos do ano, ou seja, na brotação primaveril.",
+      "note": "The source speaks of citrus in general (orange trees included), not of sweet orange alone.",
+      "source": "embrapa-doc343"
+    },
+    {
+      "field": "candidate.colorClimate",
+      "value": "More anthocyanin under temperate climate with pronounced daily temperature swings during the harvest period.",
+      "scope": "group:Blood oranges",
+      "region": "Rio Grande do Sul, Brazil",
+      "quote": "Há maior produção de antocianinas sob condições de clima temperado, onde as amplitudes térmicas diárias são pronunciadas durante o período de colheita",
+      "source": "embrapa-doc362"
+    },
+    {
+      "field": "candidate.postharvestColorStorage",
+      "value": "Anthocyanin can rise after harvest by storing the fruit at 4 to 10 °C for 30 to 90 days.",
+      "scope": "group:Blood oranges",
+      "quote": "a concentração de antocianinas nos frutos de laranjas sanguíneas também pode ser aumentada na pós-colheita, por meio da conservação dos frutos sob temperaturas de 4 ºC a 10 ºC durante 30 a 90 dias",
+      "source": "embrapa-doc362"
+    }
+  ]
+}

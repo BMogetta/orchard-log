@@ -1,0 +1,1104 @@
+{
+  "acceptedName": "Acca sellowiana",
+  "authority": "(O.Berg) Burret",
+  "backboneAcceptedName": "Feijoa sellowiana",
+  "taxonIds": {
+    "gbif": 3181977
+  },
+  "synonyms": ["Feijoa sellowiana", "Orthostemon sellowianus"],
+  "commonNames": [
+    "feijoa",
+    "guayabo del país",
+    "goiabeira-serrana",
+    "goiaba-serrana",
+    "pineapple guava",
+    "guavasteen"
+  ],
+  "updatedAt": "2026-12-15",
+  "sources": {
+    "morton-feijoa": {
+      "url": "https://hort.purdue.edu/newcrop/morton/feijoa.html",
+      "title": "Feijoa",
+      "publisher": "Purdue University (Morton, Fruits of Warm Climates, 1987)",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "ncsu-acca-sellowiana": {
+      "url": "https://plants.ces.ncsu.edu/plants/acca-sellowiana/",
+      "title": "Acca sellowiana (Feijoa, Guava, Guavasteen, Pineapple Guava)",
+      "publisher": "North Carolina Extension Gardener Plant Toolbox, NC State University",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "ucanr-sonoma-pineapple-guava": {
+      "url": "https://ucanr.edu/site/mg-sonoma/pineapple-guava",
+      "title": "Pineapple Guava",
+      "publisher": "UC Master Gardener Program of Sonoma County, University of California ANR",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "rhs-feijoa-sellowiana": {
+      "url": "https://www.rhs.org.uk/plants/7149/feijoa-sellowiana-f/details",
+      "title": "Feijoa sellowiana (F) pineapple guava",
+      "publisher": "Royal Horticultural Society",
+      "tier": 2,
+      "accessedAt": "2026-12-15"
+    },
+    "embrapa-goiaba-serrana-organica": {
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1085073/1/CarlosRobertoMartins208664931PB.pdf",
+      "title": "Caracterizacao fisico-quimica de frutos de genotipos de goiabeira-serrana em sistema organico (Martins et al.)",
+      "publisher": "Embrapa Clima Temperado (Alice repository)",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "embrapa-doc288": {
+      "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/747166/1/documento288.pdf",
+      "title": "Cultivo e Conservacao da Feijoa: Uma Homenagem a Um Agricultor Guardiao (Documentos 288)",
+      "publisher": "Embrapa Clima Temperado (Cardoso, 2009)",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "pab-feijoa-phenology": {
+      "url": "https://apct.sede.embrapa.br/pab/article/download/26807/14778/128051",
+      "title": "Phenological behavior of feijoa accessions in their main diversity center",
+      "publisher": "Pesquisa Agropecuaria Brasileira, Embrapa (Sanchez-Mora et al., 2020)",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "ufifas-hs1424": {
+      "url": "https://ask.ifas.ufl.edu/publication/HS1424/pdf",
+      "title": "Growing Feijoa Fruit in Florida (HS1424)",
+      "publisher": "University of Florida IFAS Extension (Folta, Huff and Sarkhosh, 2021)",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "argentina-ficha-falso-guayabo": {
+      "url": "https://www.argentina.gob.ar/sites/default/files/ficha_falso_guayabo.pdf",
+      "title": "Ficha falso guayabo (Acca sellowiana)",
+      "publisher": "Government of Argentina (argentina.gob.ar; issuing agency not named in the file)",
+      "tier": 2,
+      "accessedAt": "2026-12-15"
+    },
+    "agrociencia-uy-cultivars": {
+      "url": "https://agrocienciauruguay.uy/index.php/agrociencia/article/download/1806/1931",
+      "title": "Uruguayan feijoa (Feijoa sellowiana) cultivars",
+      "publisher": "Agrociencia Uruguay, Universidad de la Republica and INIA (Dini et al., 2025)",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    }
+  },
+  "claims": [
+    {
+      "field": "referenceNotes",
+      "value": "Native to extreme southern Brazil, northern Argentina, western Paraguay and Uruguay, where it grows wild in the mountains.",
+      "scope": "species",
+      "quote": "The feijoa is native to extreme southern Brazil, northern Argentina, western Paraguay and Uruguay where it is common wild in the mountains.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "referenceNotes",
+      "value": "Known as feijoa or goiaba do mato; native to the southern Brazilian plateau and north-eastern Uruguay.",
+      "scope": "species",
+      "region": "Southern Brazil",
+      "quote": "A goiabeira-serrana (Acca sellowiana Berg.) conhecida como feijoa, goiaba do mato, é nativa de origem do Planalto meridional brasileiro e nordeste do Uruguai",
+      "source": "embrapa-goiaba-serrana-organica"
+    },
+    {
+      "field": "candidate.localNames",
+      "value": "guayabo del pais (Uruguay)",
+      "scope": "species",
+      "region": "Uruguay",
+      "quote": "In Uruguay, it is called, in Spanish, guayabo del pais.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "sunSpec",
+      "value": "full-sun",
+      "scope": "species",
+      "region": "England",
+      "quote": "In England, the feijoa is much appreciated as a wall shrub, though it flowers profusely only in sunny locations.",
+      "note": "Flowers profusely only in sun; Morton also says it can tolerate partial shade.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "sunSpec",
+      "value": "full-sun",
+      "scope": "species",
+      "quote": "Best flowering and fruiting occurs in full sun but tolerates light shade.",
+      "source": "ncsu-acca-sellowiana"
+    },
+    {
+      "field": "sunSpec",
+      "value": "full-sun",
+      "scope": "species",
+      "region": "United Kingdom",
+      "quote": "Grow in light, well-drained soil in full sun in a sheltered site",
+      "source": "rhs-feijoa-sellowiana"
+    },
+    {
+      "field": "waterSpec",
+      "value": "moderate",
+      "scope": "species",
+      "quote": "It is drought-resistant but needs adequate water for fruit production.",
+      "note": "Mapping is judgement: drought-resistant plant that needs regular water to fruit.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "waterSpec",
+      "value": "moderate",
+      "scope": "species",
+      "quote": "Consistent soil moisture is important to produce quality fruits. Water deeply and regularly and provide mulch to add nutrients and protect the shallow roots.",
+      "note": "Mapping is judgement: consistent moisture for fruit quality.",
+      "source": "ncsu-acca-sellowiana"
+    },
+    {
+      "field": "waterSpec",
+      "value": "moderate",
+      "scope": "species",
+      "region": "Sonoma County, California",
+      "quote": "Pineapple guava is drought-tolerant once established but benefits from periodic watering during the dry season to optimize fruiting.",
+      "note": "Mapping is judgement: drought-tolerant once established, periodic watering for fruit.",
+      "source": "ucanr-sonoma-pineapple-guava"
+    },
+    {
+      "field": "minTempC",
+      "value": -9.4,
+      "scope": "species",
+      "quote": "it can withstand temperatures as low as 12º to 15º F",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 15
+      },
+      "note": "The source gives a range of 12 to 15 F (-11.1 to -9.4 C); the warmer end is used. This is the plant's tolerance, not the flowers' or fruit's.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "deciduous",
+      "value": "evergreen",
+      "scope": "species",
+      "quote": "The evergreen, opposite, short-petioled, bluntly elliptical leaves are thick, leathery",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "deciduous",
+      "value": "evergreen",
+      "scope": "species",
+      "quote": "Pineapple guava is an evergreen perennial shrub native to South America in the myrtle family (Myrtaceae).",
+      "source": "ncsu-acca-sellowiana"
+    },
+    {
+      "field": "deciduous",
+      "value": "evergreen",
+      "scope": "species",
+      "quote": "An evergreen shrub with grey-green leaves densely white-felted on the underside.",
+      "source": "rhs-feijoa-sellowiana"
+    },
+    {
+      "field": "matureHeightM",
+      "value": 6,
+      "scope": "species",
+      "quote": "The plant is a bushy shrub 3 to 20 ft (0.9-6 m) or more in height with pale gray bark",
+      "note": "Range given is 0.9 to 6 m or more; the upper value is used.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "matureHeightM",
+      "value": 4.6,
+      "scope": "species",
+      "quote": "Pineapple guava will reach 10 to 15 ft. in height with an equal spread in tropical areas",
+      "conversion": {
+        "kind": "ft_to_m",
+        "from": 15
+      },
+      "note": "Upper value for tropical areas; the same page says 5 to 6 ft in North Carolina.",
+      "source": "ncsu-acca-sellowiana"
+    },
+    {
+      "field": "matureSpreadM",
+      "value": 4.6,
+      "scope": "species",
+      "quote": "Pineapple guava will reach 10 to 15 ft. in height with an equal spread in tropical areas",
+      "conversion": {
+        "kind": "ft_to_m",
+        "from": 15
+      },
+      "note": "Spread equals height per the source.",
+      "source": "ncsu-acca-sellowiana"
+    },
+    {
+      "field": "matureHeightM",
+      "value": 7.6,
+      "scope": "species",
+      "region": "Sonoma County, California",
+      "quote": "Expect slow growth the first few years leading to an 15-25 ft. height and an equal spread after many years.",
+      "conversion": {
+        "kind": "ft_to_m",
+        "from": 25
+      },
+      "note": "Upper value of 15-25 ft.",
+      "source": "ucanr-sonoma-pineapple-guava"
+    },
+    {
+      "field": "matureSpreadM",
+      "value": 7.6,
+      "scope": "species",
+      "region": "Sonoma County, California",
+      "quote": "Expect slow growth the first few years leading to an 15-25 ft. height and an equal spread after many years.",
+      "conversion": {
+        "kind": "ft_to_m",
+        "from": 25
+      },
+      "note": "Upper value of 15-25 ft; spread equals height per the source.",
+      "source": "ucanr-sonoma-pineapple-guava"
+    },
+    {
+      "field": "matureHeightM",
+      "value": 2.5,
+      "scope": "species",
+      "region": "United Kingdom",
+      "quote": "Max Height 1.5-2.5 metres",
+      "note": "Upper value of 1.5-2.5 m.",
+      "source": "rhs-feijoa-sellowiana"
+    },
+    {
+      "field": "matureSpreadM",
+      "value": 2.5,
+      "scope": "species",
+      "region": "United Kingdom",
+      "quote": "Max Spread 1.5-2.5 metres",
+      "note": "Upper value of 1.5-2.5 m.",
+      "source": "rhs-feijoa-sellowiana"
+    },
+    {
+      "field": "matureHeightM",
+      "value": 5,
+      "scope": "species",
+      "region": "Southern Brazil",
+      "quote": "A planta adulta é um arbusto de até 5 m de altura, de tronco curto e tortuoso",
+      "source": "embrapa-doc288"
+    },
+    {
+      "field": "soilPhSpec",
+      "value": "slightly-acidic",
+      "scope": "species",
+      "quote": "Some believe that an acid soil is best but the feijoa has done well on soil with a pH of 6.2.",
+      "note": "pH 6.2 mapped to slightly acidic.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "soilPhSpec",
+      "value": "neutral",
+      "scope": "species",
+      "region": "United Kingdom",
+      "quote": "Well-drained pH Alkaline or Neutral",
+      "note": "RHS lists both alkaline and neutral; one claim per value.",
+      "source": "rhs-feijoa-sellowiana"
+    },
+    {
+      "field": "soilPhSpec",
+      "value": "alkaline",
+      "scope": "species",
+      "region": "United Kingdom",
+      "quote": "Well-drained pH Alkaline or Neutral",
+      "note": "RHS lists both alkaline and neutral; one claim per value.",
+      "source": "rhs-feijoa-sellowiana"
+    },
+    {
+      "field": "windTolerance",
+      "value": "high",
+      "scope": "species",
+      "region": "New Zealand",
+      "quote": "New Zealanders also plant the feijoa as a windbreak around wind-sensitive crops.",
+      "note": "Mapping is judgement: used as a windbreak.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "fertilizerNotes",
+      "value": "For fruit, use a fertilizer low in nitrogen to avoid excessive vegetative growth.",
+      "scope": "species",
+      "quote": "If planted for its fruit, fertilizer should be low in nitrogen to avoid excessive vegetative growth.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "pruningTiming",
+      "value": "not-needed",
+      "scope": "species",
+      "region": "United Kingdom",
+      "quote": "No pruning necessary but pruning group 8 to remove any winter damaged growth in late spring",
+      "source": "rhs-feijoa-sellowiana"
+    },
+    {
+      "field": "pruningNotes",
+      "value": "No pruning needed; remove winter-damaged growth in late spring (RHS pruning group 8).",
+      "scope": "species",
+      "region": "United Kingdom",
+      "quote": "No pruning necessary but pruning group 8 to remove any winter damaged growth in late spring",
+      "source": "rhs-feijoa-sellowiana"
+    },
+    {
+      "field": "pruningNotes",
+      "value": "Fruit is borne on young wood, so pruning reduces the crop; remove all shoots below 30 cm from the ground.",
+      "scope": "species",
+      "quote": "As the fruit is borne on young wood, pruning reduces the crop, but all shoots below 12 in (30 cm) from the ground should be removed.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "pruningNotes",
+      "value": "Once at the desired size, prune heavily in early spring and again later in summer to keep it there.",
+      "scope": "species",
+      "region": "Sonoma County, California",
+      "quote": "Once it reaches the desired height and width, heavy pruning in early spring and later in summer will maintain those proportions.",
+      "source": "ucanr-sonoma-pineapple-guava"
+    },
+    {
+      "field": "pollination",
+      "value": "needs-partner",
+      "scope": "species",
+      "quote": "One should plant 2 or more bushes together for cross-pollination unless the cultivar is known to be self-compatible. Poor bearing is usually the result of inadequate pollination.",
+      "note": "Applies to seedlings and unknown cultivars; some cultivars are self-compatible.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "pollination",
+      "value": "partial-self",
+      "scope": "species",
+      "region": "Sonoma County, California",
+      "quote": "Most improved varieties are self-fertile but not all are. Know the pollination requirement when you purchase a tree. Fruit production is normally heavy, but two plants usually produce an even more bountiful crop.",
+      "note": "Mapping is judgement: most varieties self-fertile, but two plants crop better.",
+      "source": "ucanr-sonoma-pineapple-guava"
+    },
+    {
+      "field": "candidate.pollinators",
+      "value": "Bees are the chief pollinators; birds that eat the flowers are said to carry pollen too.",
+      "scope": "species",
+      "quote": "It has been said that feijoa pollen is transferred by birds that are attracted to and eat the flowers, but bees are the chief pollinators.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "candidate.pollinators",
+      "value": "Flowers attract bees to the nectar and birds to the sweet petals.",
+      "scope": "species",
+      "region": "Sonoma County, California",
+      "quote": "Blossoms appear throughout spring, attracting bees to nectar and birds to the deliciously sweet, edible flower petals but not to the fruits.",
+      "source": "ucanr-sonoma-pineapple-guava"
+    },
+    {
+      "field": "candidate.handPollination",
+      "value": "60-90% fruit set with compatible pollen; hand pollination nearly 100% effective.",
+      "scope": "species",
+      "quote": "Most flowers pollinated with compatible pollen show 60 to 90% fruit-set. Hand-pollination is nearly 100% effective.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "candidate.edibleFlowers",
+      "value": "Thick, spicy petals are eaten fresh; picking them does not interfere with fruit set.",
+      "scope": "species",
+      "quote": "The thick petals are spicy and are eaten fresh by children and sometimes by adults. The petals may be plucked without interfering with fruit set.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "candidate.edibleFlowers",
+      "value": "Edible flowers that taste like marshmallows; eaten fresh, in salads or on cakes.",
+      "scope": "species",
+      "quote": "The edible flowers taste like marshmellows and can be eaten like candy. Pair them with berries, or other fruit.  Eat them on salads or use them to decorate cakes.",
+      "source": "ncsu-acca-sellowiana"
+    },
+    {
+      "field": "candidate.edibleFlowers",
+      "value": "Sweet, edible flower petals.",
+      "scope": "species",
+      "quote": "attracting bees to nectar and birds to the deliciously sweet, edible flower petals but not to the fruits",
+      "source": "ucanr-sonoma-pineapple-guava"
+    },
+    {
+      "field": "fruitingSeason",
+      "value": "February to May (New Zealand)",
+      "scope": "species",
+      "region": "New Zealand",
+      "quote": "In New Zealand fruits are borne from early February to May.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "fruitingSeason",
+      "value": "February to April (southern Brazil)",
+      "scope": "species",
+      "region": "Southern Brazil",
+      "quote": "A floração ocorre na primavera (setembro a novembro) e a maturação dos frutos de fevereiro a abril (MARCHIORI; SOBRAL, 1997).",
+      "source": "embrapa-doc288"
+    },
+    {
+      "field": "fruitingSeason",
+      "value": "March to May (Sao Joaquim, Santa Catarina, Brazil)",
+      "scope": "species",
+      "region": "Sao Joaquim, Santa Catarina, Brazil",
+      "quote": "flowering occurred predominantly in November (90%); and harvest began in March and lasted until May.",
+      "source": "pab-feijoa-phenology"
+    },
+    {
+      "field": "candidate.floweringMonths",
+      "value": {
+        "months": [11]
+      },
+      "scope": "species",
+      "region": "Uruguay",
+      "quote": "Flowering occurs in November in Uruguay",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "candidate.floweringMonths",
+      "value": {
+        "months": [9, 10, 11]
+      },
+      "scope": "species",
+      "region": "Southern Brazil",
+      "quote": "A floração ocorre na primavera (setembro a novembro)",
+      "source": "embrapa-doc288"
+    },
+    {
+      "field": "candidate.floweringMonths",
+      "value": {
+        "months": [11]
+      },
+      "scope": "species",
+      "region": "Sao Joaquim, Santa Catarina, Brazil",
+      "quote": "flowering occurred predominantly in November (90%)",
+      "source": "pab-feijoa-phenology"
+    },
+    {
+      "field": "candidate.floweringMonths",
+      "value": {
+        "months": [11, 12]
+      },
+      "scope": "species",
+      "region": "North Carolina, USA",
+      "quote": "bloom May-June with fleshy white sepals tinged with purple",
+      "conversion": {
+        "kind": "hemisphere_shift",
+        "from": {
+          "months": [5, 6]
+        }
+      },
+      "source": "ncsu-acca-sellowiana"
+    },
+    {
+      "field": "candidate.fruitingMonths",
+      "value": {
+        "months": [2, 3, 4, 5]
+      },
+      "scope": "species",
+      "region": "New Zealand",
+      "quote": "In New Zealand fruits are borne from early February to May.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "candidate.fruitingMonths",
+      "value": {
+        "months": [2, 3, 4]
+      },
+      "scope": "species",
+      "region": "Southern Brazil",
+      "quote": "a maturação dos frutos de fevereiro a abril",
+      "source": "embrapa-doc288"
+    },
+    {
+      "field": "candidate.fruitingMonths",
+      "value": {
+        "months": [3, 4, 5]
+      },
+      "scope": "species",
+      "region": "Sao Joaquim, Santa Catarina, Brazil",
+      "quote": "harvest began in March and lasted until May",
+      "source": "pab-feijoa-phenology"
+    },
+    {
+      "field": "candidate.fruitingMonths",
+      "value": {
+        "months": [4, 5, 6]
+      },
+      "scope": "species",
+      "region": "Sonoma County, California",
+      "quote": "Fruits ripen late October-December when they naturally fall.",
+      "conversion": {
+        "kind": "hemisphere_shift",
+        "from": {
+          "months": [10, 11, 12]
+        }
+      },
+      "source": "ucanr-sonoma-pineapple-guava"
+    },
+    {
+      "field": "candidate.flowerToHarvestMonths",
+      "value": [4.5, 6],
+      "scope": "species",
+      "region": "Southern California",
+      "quote": "In southern California the fruits ripen 4 1/2 to 6 months after flowers appear",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "candidate.flowerToHarvestMonths",
+      "value": [4, 7],
+      "scope": "species",
+      "quote": "Takes 4-7 months to ripen depending on the climate.",
+      "source": "ncsu-acca-sellowiana"
+    },
+    {
+      "field": "candidate.harvestDurationWeeks",
+      "value": [3, 4],
+      "scope": "species",
+      "region": "Southern Brazil",
+      "quote": "the length of fruit ripeness season in Southern Brazil extends from the end of February until the beginning of June, and last for about 3 to 4 weeks in most accessions",
+      "note": "Per accession; the regional season spans late February to early June.",
+      "source": "pab-feijoa-phenology"
+    },
+    {
+      "field": "candidate.harvestIndicator",
+      "value": "Ripe fruit falls; collect from the ground daily and keep cool until slightly soft.",
+      "scope": "species",
+      "quote": "The fruits fall when mature and are collected daily from the ground and kept cool until slightly soft to the touch.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "candidate.yearsToFirstFruit",
+      "value": [3, 5],
+      "scope": "species",
+      "quote": "The plant fruits in 3 to 5 years from seed.",
+      "note": "From seed.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "candidate.yearsToFirstFruit",
+      "value": 2,
+      "scope": "species",
+      "quote": "gives a low percentage of \"takes\" but grafted plants will bear in 2 years.",
+      "note": "Grafted plants.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "candidate.propagation",
+      "value": "Usually from seed, which is fairly but not fully true to type; named selections need vegetative propagation.",
+      "scope": "species",
+      "quote": "The feijoa is generally grown from seed and reproduces fairly, but not absolutely, true to type. ... To reproduce a special selection, vegetative propagation is, of course, necessary.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "candidate.propagation",
+      "value": "Seed is most reliable; named cultivars from cuttings taken in summer.",
+      "scope": "species",
+      "quote": "Propagation of Guava is most reliable from seed which has been separated from the ripe fruit, but cuttings taken in summer are rooted for the propagation of named cultivars.",
+      "source": "ncsu-acca-sellowiana"
+    },
+    {
+      "field": "candidate.propagation",
+      "value": "Seed at 13-16 °C as soon as ripe; semi-ripe cuttings in summer.",
+      "scope": "species",
+      "region": "United Kingdom",
+      "quote": "Propagate by seed at 13-16°C (55-61°F) as soon as ripe. Propagate by semi-ripe cuttings in summer",
+      "source": "rhs-feijoa-sellowiana"
+    },
+    {
+      "field": "candidate.rootstocks",
+      "value": "Grafted on its own seedling rootstock; grafting gives a low percentage of takes.",
+      "scope": "species",
+      "quote": "Whip-, tongue-, and veneer-grafting on own rootstock the thickness of a pencil (about 2 years old) gives a low percentage of \"takes\"",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "candidate.containerSuitability",
+      "value": "Suitable for containers.",
+      "scope": "species",
+      "quote": "Use this plant as a specimen, in an edible garden, in a container, as a small flowering tree, or for privacy.",
+      "source": "ncsu-acca-sellowiana"
+    },
+    {
+      "field": "candidate.pruningStyle",
+      "value": "Multi-stem shrub, or trained to a single-trunk tree with basal suckers removed.",
+      "scope": "species",
+      "region": "Sonoma County, California",
+      "quote": "Check for a shrub or tree form when you purchase a plant. Training may be required to achieve a single-trunk shape. Ongoing pruning is needed to preserve a tree form and to remove suckers that grow from the base.",
+      "source": "ucanr-sonoma-pineapple-guava"
+    },
+    {
+      "field": "candidate.pruningStyle",
+      "value": "Hedge (tolerates any amount of pruning).",
+      "scope": "species",
+      "region": "Sonoma County, California",
+      "quote": "Any amount of pruning is tolerated, even as a hedge.",
+      "source": "ucanr-sonoma-pineapple-guava"
+    },
+    {
+      "field": "candidate.minMaintainedSizeM",
+      "value": 2.4,
+      "scope": "species",
+      "region": "Sonoma County, California",
+      "quote": "Height and width may be kept as low as 8 x 8 ft. with regular pruning.",
+      "conversion": {
+        "kind": "ft_to_m",
+        "from": 8
+      },
+      "note": "Height and width kept by regular pruning.",
+      "source": "ucanr-sonoma-pineapple-guava"
+    },
+    {
+      "field": "candidate.rootSystem",
+      "value": "Shallow, fibrous roots that should be left undisturbed.",
+      "scope": "species",
+      "quote": "Subsequent cultivation is inadvisable because of the plant's shallow, fibrous root system which should be left undisturbed.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "candidate.climateNotes",
+      "value": "Needs a subtropical climate with low humidity.",
+      "scope": "species",
+      "quote": "The feijoa needs a subtropical climate with low humidity.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "candidate.climateNotes",
+      "value": "Fruit flavour is much better in cool than in warm regions.",
+      "scope": "species",
+      "quote": "The flavor of the fruit is much better in cool than in warm regions.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "candidate.usdaZones",
+      "value": "8a, 8b, 9a, 9b, 10a, 10b",
+      "scope": "species",
+      "quote": "USDA Plant Hardiness Zone: 8a, 8b, 9a, 9b, 10a, 10b",
+      "source": "ncsu-acca-sellowiana"
+    },
+    {
+      "field": "candidate.saltTolerance",
+      "value": "Tolerates slight exposure to salt spray.",
+      "scope": "species",
+      "quote": "The feijoa can tolerate partial shade and slight exposure to salt spray.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "candidate.commonPests",
+      "value": "Occasionally scale insects (hard wax scale, greedy scale, black scale) with associated sooty mould.",
+      "scope": "species",
+      "quote": "Occasionally it may be attacked by hard wax scale (Ceroplastes sinensis) and associated sooty mold in New Zealand and Florida, also greedy scale in New Zealand, by black scale (Saissetia oleae) in California and southern Europe.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "candidate.commonPests",
+      "value": "Fruit flies attack the ripe fruits.",
+      "scope": "species",
+      "quote": "Fruit flies attack the ripe fruits.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "candidate.commonPests",
+      "value": "Remarkably pest-resistant.",
+      "scope": "species",
+      "quote": "The shrub is remarkably pest-resistant.",
+      "source": "morton-feijoa"
+    },
+    {
+      "field": "candidate.commonPests",
+      "value": "Generally problem-free; black scale and fruit flies in some areas.",
+      "scope": "species",
+      "quote": "Generally problem-free but black scale and fruit flies can occur in some areas.",
+      "source": "ncsu-acca-sellowiana"
+    },
+    {
+      "field": "candidate.commonPests",
+      "value": "In Brazil, South American fruit fly (Anastrepha fraterculus) and anthracnose (Colletotrichum) are the main obstacles to orchards.",
+      "scope": "species",
+      "region": "Brazil",
+      "quote": "Para a realidade brasileira a mosca das frutas (Anastrepha fraterculus (Wied.) e a antracnose (Colletotrichum sp.) são apontados como os maiores obstáculos para a implantação de pomares comerciais.",
+      "source": "embrapa-doc288"
+    },
+    {
+      "field": "candidate.commonDiseases",
+      "value": "Anthracnose in Brazil's humidity and heat: root rot, black fruit spots and rot, seedling death, branch dieback, sudden death of adult plants.",
+      "scope": "species",
+      "region": "Brazil",
+      "quote": "Nas condições de umidade e temperatura do Brasil, a antracnose pode causar diversos problemas na feijoa, como a podridão das raízes, podridão e manchas negras nos frutos, redução na germinação, mortalidade de plântulas e dessecamento dos ramos ... sendo freqüente a morte súbita de plantas adultas atacadas pelo fungo",
+      "source": "embrapa-doc288"
+    },
+    {
+      "field": "candidate.commonPests",
+      "value": "Usually pest-free and disease-free.",
+      "scope": "species",
+      "region": "United Kingdom",
+      "quote": "Pests Usually pest-free Diseases Usually disease free",
+      "source": "rhs-feijoa-sellowiana"
+    },
+    {
+      "field": "referenceNotes",
+      "value": "Native to southern Brazil, northern Argentina, Paraguay and Uruguay; grown worldwide in tropical and subtropical climates.",
+      "scope": "species",
+      "quote": "native to southern Brazil, northern Argentina, Paraguay, and Uruguay, and is grown throughout the world in tropical and subtropical climates",
+      "note": "The PDF text drops the fi/fl/ff ligatures ('fower'), so quotes avoid words that contain them.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "minTempC",
+      "value": -6.7,
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "but tree injury is likely below 20°F, and fruit injury below 28°F.",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 20
+      },
+      "note": "Tree injury threshold.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "candidate.fruitInjuryTempC",
+      "value": -2.2,
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "but tree injury is likely below 20°F, and fruit injury below 28°F.",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 28
+      },
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "candidate.fruitHeatDamageTempC",
+      "value": 38,
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "High heat can damage the fruits (above 100°F/38°C), especially when accompanied by low humidity.",
+      "note": "Fruit damage threshold; the source gives no heat limit for the tree.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "chillHoursRequired",
+      "value": "yes",
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "Chilling appears to be required for ... although the amount required is poorly studied and cultivar dependent",
+      "note": "Hedged: chilling appears required for flower bud initiation (not for survival); poorly studied and cultivar dependent. The omitted words contain a ligature the PDF text drops. The PDF text drops the fi/fl/ff ligatures ('fower'), so quotes avoid words that contain them.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "chillHoursMinSpec",
+      "value": 50,
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "although the amount required is poorly studied and cultivar dependent. Estimates are documented at between 50–200 hours",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "chillHoursMaxSpec",
+      "value": 200,
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "although the amount required is poorly studied and cultivar dependent. Estimates are documented at between 50–200 hours",
+      "note": "Kept as the upper end of the published estimate, but the same sentence adds that little fruiting is seen where about 200 hours accumulate (central Florida), so 200 h is not a safe amount.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "candidate.usdaZones",
+      "value": "8-11",
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "It can be grown in zones 8–11",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "candidate.saltTolerance",
+      "value": "Tolerates salt spray; suited to coastal regions.",
+      "scope": "species",
+      "quote": "plants are well suited for coastal regions because they tolerate salt spray.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "soilPhSpec",
+      "value": "slightly-acidic",
+      "scope": "species",
+      "quote": "Feijoa grows best in well-drained soils with a pH of 5.5–7.0.",
+      "note": "pH 5.5-7.0 mapped to slightly acidic.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "candidate.soilPhRange",
+      "value": [5.5, 7.0],
+      "scope": "species",
+      "quote": "Feijoa grows best in well-drained soils with a pH of 5.5–7.0.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "waterSpec",
+      "value": "moderate",
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "It can grow well without supplemental irrigation, yet prolonged dry periods can lead to fruit and leaf drops.",
+      "note": "Mapping is judgement: grows without irrigation in Florida, where fruit development overlaps the rainy season, but long dry spells drop fruit and leaves.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "candidate.flowerToHarvestWeeks",
+      "value": [20, 26],
+      "scope": "species",
+      "quote": "Fruit matures between 20 and 26 weeks",
+      "note": "The sentence continues 'after flowering'. The PDF text drops the fi/fl/ff ligatures ('fower'), so quotes avoid words that contain them.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "candidate.windNotes",
+      "value": "Wind can bruise fruit and break weaker branches; a site sheltered from stronger winds is suggested.",
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "Wind may cause fruit bruising, and weaker branches may be damaged. A site protected from stronger winds is suggested.",
+      "note": "Recorded as a note rather than windTolerance: it is about fruit and branch damage, while other sources use the plant as a windbreak.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "candidate.propagation",
+      "value": "Easy from seed (no dormancy, sow fresh), but seedlings are not true to type.",
+      "scope": "species",
+      "quote": "Feijoas are relatively easy to start from seed, because seed dormancy is not a concern, and they can be planted immediately ... However, the resulting plants will likely not be true-to-type",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "candidate.rootstocks",
+      "value": "Seedlings, since no improved rootstocks exist.",
+      "scope": "species",
+      "quote": "seedlings may also be used as rootstocks for desirable scion cultivars, because improved rootstocks have not been developed.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "candidate.floweringDurationDays",
+      "value": 60,
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "may continue for 60 days, depending on the cultivar",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "candidate.pollinators",
+      "value": "Self-incompatible trees outcross and depend on bees and birds for pollination.",
+      "scope": "species",
+      "quote": "Self-incompatible trees preferentially outcross to produce fruit and depend on bees and birds for pollination.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "pollination",
+      "value": "partial-self",
+      "scope": "species",
+      "quote": "all feijoa varieties are at best partially self-fertile and produce larger crops when pollinated by another variety.",
+      "note": "The sentence starts 'Outside of the truly self-fertile Unique'.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "candidate.pruningStyle",
+      "value": "Hedge with the 5-6 strongest basal trunks, or tree form with a single trunk and 4-6 branches.",
+      "scope": "species",
+      "quote": "For in-hedge cultivation, growers allow only the 5–6 strongest basal trunks to grow. When training as a tree form, a single trunk with 4–6 branches is maintained",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "matureHeightM",
+      "value": 4.6,
+      "scope": "species",
+      "quote": "at maturity trees can reach a height of 10–15",
+      "conversion": {
+        "kind": "ft_to_m",
+        "from": 15
+      },
+      "note": "Tree form; the page continues 'ft (3-5 m)'. The PDF text drops the fi/fl/ff ligatures ('fower'), so quotes avoid words that contain them.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "pruningNotes",
+      "value": "Minimal pruning, only to build and keep the chosen structure (hedge or tree); shorten shoots to control spread or open the canopy.",
+      "scope": "species",
+      "quote": "Minimal pruning is necessary, other than to develop and maintain desired structure (hedge vs tree). Shoots can be shortened to control branch spread or lighten the canopy",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "candidate.rootSystem",
+      "value": "Shallow roots; no cultivation around the plant.",
+      "scope": "species",
+      "quote": "shallow rooting of feijoa precludes cultivation around the plants",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "fertilizerType",
+      "value": "general-npk",
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "Conventional fertilizers, such as 10-10-10 or 8-3-9, may provide adequate nitrogen, phosphorus, and potassium.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "fertilizerNotes",
+      "value": "Granular: 0.5-1 lb per young plant, no more than 2 lb per mature plant, from late winter through fall every 4 to 6 weeks.",
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "If granular fertilizer is used, small amounts (0.5 lb/plant to 1 lb/plant for young plants and no more than 2 lb for mature plants) should be made from late winter through fall on 4-to-6-week intervals.",
+      "note": "In-ground Florida rates, not container rates: 0.5-1 lb is about 0.23-0.45 kg, 2 lb about 0.9 kg.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "fertilizerNotes",
+      "value": "Provide secondary nutrients and micronutrients as well as NPK.",
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "It is also essential to provide secondary nutrients and micronutrients to maximize plant health and fruit quality.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "candidate.yearsToFirstFruit",
+      "value": [2, 4],
+      "scope": "species",
+      "quote": "harvest of fruit happens 2–4 years",
+      "note": "The sentence continues 'after planting'. The PDF text drops the fi/fl/ff ligatures ('fower'), so quotes avoid words that contain them.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "candidate.yearsToFullBearing",
+      "value": [8, 10],
+      "scope": "species",
+      "quote": "plants reach maturity and full fruiting at 8–10 years.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "candidate.productiveLifeYears",
+      "value": [30, 40],
+      "scope": "species",
+      "quote": "estimated production life of feijoa is 30–40 years",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "candidate.fruitingMonths",
+      "value": {
+        "months": [3, 4, 5]
+      },
+      "scope": "species",
+      "region": "Florida, USA",
+      "quote": "Harvest begins as early as September and lasts through November, depending on variety.",
+      "conversion": {
+        "kind": "hemisphere_shift",
+        "from": {
+          "months": [9, 10, 11]
+        }
+      },
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "candidate.commonPests",
+      "value": "Scale, thrips and fruit flies reported in New Zealand and South America.",
+      "scope": "species",
+      "quote": "In New Zealand and South America insect pests like scale, thrips, and some species of fruit",
+      "note": "The sentence continues 'flies have been reported'. The PDF text drops the fi/fl/ff ligatures ('fower'), so quotes avoid words that contain them.",
+      "source": "ufifas-hs1424"
+    },
+    {
+      "field": "referenceNotes",
+      "value": "Native to north-eastern Argentina, southern Brazil and north-eastern Uruguay; in Argentina it grows wild in southern Misiones.",
+      "scope": "species",
+      "region": "Argentina",
+      "quote": "Es nativa del nordeste de Argentina, sur de Brasil y nordeste de Uruguay. En Argentina se la encuentra naturalmente en el sur de la provincia de Misiones",
+      "note": "MANUAL: argentina.gob.ar/sites/default/files is a file area shared by every national government body and is not on the trusted list; the PDF does not name the issuing agency.",
+      "source": "argentina-ficha-falso-guayabo"
+    },
+    {
+      "field": "matureHeightM",
+      "value": 6.5,
+      "scope": "species",
+      "region": "Argentina",
+      "quote": "que crece como arbusto hasta los 3 m de altura, o como árbol hasta los 6,5 m.",
+      "note": "6.5 m as a tree, 3 m as a shrub. MANUAL: argentina.gob.ar/sites/default/files is a file area shared by every national government body and is not on the trusted list; the PDF does not name the issuing agency.",
+      "source": "argentina-ficha-falso-guayabo"
+    },
+    {
+      "field": "sunSpec",
+      "value": "full-sun",
+      "scope": "species",
+      "region": "Argentina",
+      "quote": "Crece tanto al sol como en lugares sombríos. La floración, polinización y fructificación se da mejor a plena exposición solar.",
+      "note": "MANUAL: argentina.gob.ar/sites/default/files is a file area shared by every national government body and is not on the trusted list; the PDF does not name the issuing agency.",
+      "source": "argentina-ficha-falso-guayabo"
+    },
+    {
+      "field": "windTolerance",
+      "value": "high",
+      "scope": "species",
+      "region": "Argentina",
+      "quote": "Es resistente a los vientos fuertes.",
+      "note": "MANUAL: argentina.gob.ar/sites/default/files is a file area shared by every national government body and is not on the trusted list; the PDF does not name the issuing agency.",
+      "source": "argentina-ficha-falso-guayabo"
+    },
+    {
+      "field": "pollination",
+      "value": "partial-self",
+      "scope": "species",
+      "region": "Argentina",
+      "quote": "La polinización puede ser autógama o alógama.",
+      "note": "Mapping is judgement: self or cross pollination. MANUAL: argentina.gob.ar/sites/default/files is a file area shared by every national government body and is not on the trusted list; the PDF does not name the issuing agency.",
+      "source": "argentina-ficha-falso-guayabo"
+    },
+    {
+      "field": "candidate.floweringDurationDays",
+      "value": [30, 50],
+      "scope": "species",
+      "region": "Argentina",
+      "quote": "La floración dura entre 30 y 50 días.",
+      "note": "MANUAL: argentina.gob.ar/sites/default/files is a file area shared by every national government body and is not on the trusted list; the PDF does not name the issuing agency.",
+      "source": "argentina-ficha-falso-guayabo"
+    },
+    {
+      "field": "candidate.productiveLifeYears",
+      "value": "more than 30 years",
+      "scope": "species",
+      "region": "Argentina",
+      "quote": "Puede producir frutos durante más de 30 años.",
+      "note": "MANUAL: argentina.gob.ar/sites/default/files is a file area shared by every national government body and is not on the trusted list; the PDF does not name the issuing agency.",
+      "source": "argentina-ficha-falso-guayabo"
+    },
+    {
+      "field": "candidate.edibleFlowers",
+      "value": "In Obera (Misiones) people eat the fleshy, sweet petals.",
+      "scope": "species",
+      "region": "Misiones, Argentina",
+      "quote": "En el departamento de Oberá, donde hay poblaciones de Acca sellowiana, los lugareños consumen sus pétalos carnosos y dulces, tan apreciados como sus frutos frescos.",
+      "note": "MANUAL: argentina.gob.ar/sites/default/files is a file area shared by every national government body and is not on the trusted list; the PDF does not name the issuing agency.",
+      "source": "argentina-ficha-falso-guayabo"
+    },
+    {
+      "field": "candidate.fruitingMonths",
+      "value": {
+        "months": [3, 4, 5]
+      },
+      "scope": "group:INIA-Fagro cultivars",
+      "region": "Canelones, southern Uruguay",
+      "quote": "allowing for fresh fruit from early March to late May",
+      "note": "Combined, staggered harvest of the four registered cultivars, not one plant's season.",
+      "source": "agrociencia-uy-cultivars"
+    },
+    {
+      "field": "pollination",
+      "value": "needs-partner",
+      "scope": "species",
+      "region": "Uruguay",
+      "quote": "This crop is considered predominantly allogamous(2), so planting at least two cultivars together is recommended.",
+      "note": "Two cultivars, Islena and Cerrillana, show some self-compatibility (unpublished data).",
+      "source": "agrociencia-uy-cultivars"
+    },
+    {
+      "field": "candidate.yearsToFirstFruit",
+      "value": "second to third year after planting",
+      "scope": "group:INIA-Fagro cultivars",
+      "region": "Canelones, southern Uruguay",
+      "quote": "Production generally takes place between the second and third year after planting",
+      "note": "Clonal plants of the registered cultivars; Artillera is the least precocious.",
+      "source": "agrociencia-uy-cultivars"
+    },
+    {
+      "field": "candidate.waterloggingTolerance",
+      "value": "Poor: no cultivar tolerates excessive soil moisture or compaction well.",
+      "scope": "group:INIA-Fagro cultivars",
+      "region": "Canelones, southern Uruguay",
+      "quote": "none of the cultivars tolerates excessive soil moisture or compaction well",
+      "note": "Cerrillana seems to adapt best.",
+      "source": "agrociencia-uy-cultivars"
+    }
+  ]
+}

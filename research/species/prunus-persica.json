@@ -1,0 +1,703 @@
+{
+  "acceptedName": "Prunus persica",
+  "authority": "(L.) Batsch",
+  "taxonIds": {
+    "gbif": 8149923
+  },
+  "synonyms": ["Amygdalus persica", "Persica vulgaris"],
+  "commonNames": [
+    "duraznero",
+    "durazno",
+    "pessegueiro",
+    "nectarina",
+    "nectarino",
+    "nectarine"
+  ],
+  "updatedAt": "2026-12-15",
+  "sources": {
+    "ncsu-toolbox": {
+      "url": "https://plants.ces.ncsu.edu/plants/prunus-persica/",
+      "title": "Prunus persica",
+      "publisher": "North Carolina State University Extension (Extension Gardener Plant Toolbox)",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "ncsu-handbook-15": {
+      "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/15-tree-fruit-and-nuts",
+      "title": "Extension Gardener Handbook, 15. Tree Fruit and Nuts",
+      "publisher": "North Carolina State University Extension",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "clemson-pruning": {
+      "url": "https://hgic.clemson.edu/factsheet/pruning-peaches-nectarines/",
+      "title": "Pruning Peaches & Nectarines",
+      "publisher": "Clemson Cooperative Extension, Home & Garden Information Center",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "ucanr-marin-peach": {
+      "url": "https://ucanr.edu/site/uc-marin-master-gardeners/document/peach",
+      "title": "Peach",
+      "publisher": "University of California Agriculture and Natural Resources, UC Marin Master Gardeners",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "rhs-bonanza": {
+      "url": "https://www.rhs.org.uk/plants/82321/prunus-persica-bonanza-f/details",
+      "title": "Prunus persica 'Bonanza' (F)",
+      "publisher": "Royal Horticultural Society",
+      "tier": 2,
+      "accessedAt": "2026-12-15"
+    },
+    "dini-2021-southern-cone": {
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1131211/1/Artigo-Duraznero.pdf",
+      "title": "Duraznero: situación actual en Uruguay, Brasil y Argentina (Agrociencia Uruguay 25(NE1):394, 2021)",
+      "publisher": "Embrapa Alice repository (Dini, Raseira, Valentini, Zoppolo; INIA Uruguay, Embrapa, INTA San Pedro)",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "inta-sanpedro-pruning": {
+      "url": "https://repositorio.inta.gob.ar/xmlui/bitstream/handle/20.500.12123/15650/INTA_CRBsAsNorte_EEASanPedro_Valentini_G-Arroyo_L_La_poda_en_frutales-y-Ornamentales.pdf",
+      "title": "La poda en frutales y ornamentales (Boletín de Divulgación Técnica 15)",
+      "publisher": "INTA, EEA San Pedro (Valentini and Arroyo)",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "inta-sanpedro-home-orchard": {
+      "url": "https://repositorio.inta.gob.ar/bitstream/handle/20.500.12123/2409/INTA_CRBsAsNorte_EEASanPedro_Angel_LopezSerrano_Recomendaciones_monte_frutal_2018.pdf",
+      "title": "Recomendaciones para el manejo de cítricos y frutales de carozo a nivel familiar",
+      "publisher": "INTA, AER San Pedro (Ángel and López Serrano, 2018)",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "inta-altovalle-nutrition": {
+      "url": "https://repositorio.inta.gob.ar/xmlui/bitstream/handle/20.500.12123/9942/INTA_CRPatagoniaNorte_EEAAltoValle_Curetti_M_Nutrici%C3%B3n_mineral_frutales_clima_templado.pdf",
+      "title": "Nutrición mineral de frutales de clima templado",
+      "publisher": "INTA, EEA Alto Valle",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "inta-altovalle-stonefruit": {
+      "url": "https://repositorio.inta.gob.ar/bitstream/handle/20.500.12123/14205/INTA_CRPatagoniaNorte_EEAAltoValle_Villarreal_P_Pautas_tecnol%C3%B3gicas_frutales_carozo.pdf",
+      "title": "Pautas tecnológicas: frutales de carozo. Manejo y análisis económico-financiero",
+      "publisher": "INTA, EEA Alto Valle",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    },
+    "embrapa-peach-climate": {
+      "url": "https://www.embrapa.br/web/agencia-de-informacao-tecnologica/cultivos/pessego/pre-producao/interacao-com-o-ambiente/clima",
+      "title": "Pêssego: Clima",
+      "publisher": "Embrapa, Agência de Informação Tecnológica",
+      "tier": 1,
+      "accessedAt": "2026-12-15"
+    }
+  },
+  "claims": [
+    {
+      "field": "referenceNotes",
+      "value": "Deciduous fruit tree of the rose family, native to Asia, with many cultivars grown for peaches or nectarines.",
+      "scope": "species",
+      "quote": "The common peach is a deciduous fruit tree in the rose family that is native to Asia and has many cultivars that provide excellent peaches or nectarines.",
+      "source": "ncsu-toolbox"
+    },
+    {
+      "field": "referenceNotes",
+      "value": "The flat peach (durazno chato) is Prunus persica var. platycarpa (spelled 'platicarpa' in the source).",
+      "scope": "variety:platycarpa",
+      "quote": "la nectarina y el durazno chato (Prunus persica var. platicarpa)",
+      "note": "Flat peach. The same article notes Argentina's national catalogue lists one flat-peach cultivar.",
+      "source": "dini-2021-southern-cone"
+    },
+    {
+      "field": "deciduous",
+      "value": "deciduous",
+      "scope": "species",
+      "quote": "The common peach is a deciduous fruit tree in the rose family that is native to Asia",
+      "source": "ncsu-toolbox"
+    },
+    {
+      "field": "matureHeightM",
+      "value": 7.6,
+      "scope": "species",
+      "region": "North Carolina, USA",
+      "quote": "The tree will grow quickly to 15-25 feet tall and wide with a rounded crown and upward-growing branches.",
+      "conversion": {
+        "kind": "ft_to_m",
+        "from": 25
+      },
+      "note": "Upper end of the 15-25 ft range the source gives (the field holds one number). Unpruned landscape tree in the ground; pruned fruiting trees are kept far lower (see candidate.maintainedHeightM).",
+      "source": "ncsu-toolbox"
+    },
+    {
+      "field": "matureSpreadM",
+      "value": 7.6,
+      "scope": "species",
+      "region": "North Carolina, USA",
+      "quote": "The tree will grow quickly to 15-25 feet tall and wide with a rounded crown and upward-growing branches.",
+      "conversion": {
+        "kind": "ft_to_m",
+        "from": 25
+      },
+      "source": "ncsu-toolbox",
+      "note": "Upper end of the 15-25 ft range the source gives (the field holds one number)."
+    },
+    {
+      "field": "growthRate",
+      "value": "fast",
+      "scope": "species",
+      "quote": "Growth Rate: Rapid",
+      "source": "ncsu-toolbox"
+    },
+    {
+      "field": "sunSpec",
+      "value": "full-sun",
+      "scope": "species",
+      "quote": "For best fruiting provide the tree full sun in moist, fertile, well-drained, acidic soil.",
+      "source": "ncsu-toolbox"
+    },
+    {
+      "field": "soilPhSpec",
+      "value": "acidic",
+      "scope": "species",
+      "quote": "For best fruiting provide the tree full sun in moist, fertile, well-drained, acidic soil.",
+      "note": "The same page's attribute list gives both 'Acid (<6.0)' and 'Neutral (6.0-8.0)'; UC Marin gives pH 6.0 to 7.0 (see candidate.soilPhRange). Kept as 'acidic' because the quote says so plainly; the page's own attribute list (Acid and Neutral) and UC Marin's pH 6.0-7.0 are the counterweight.",
+      "source": "ncsu-toolbox"
+    },
+    {
+      "field": "candidate.soilPhRange",
+      "value": [6, 7],
+      "scope": "species",
+      "region": "Marin County, California, USA",
+      "quote": "Plant where the soil drains well to about three to five feet down, with a pH of 6.0 to 7.0.",
+      "source": "ucanr-marin-peach"
+    },
+    {
+      "field": "chillHoursRequired",
+      "value": "yes",
+      "scope": "species",
+      "quote": "They also require a specific number of cold days with temperatures below 45 degrees.",
+      "source": "ncsu-toolbox"
+    },
+    {
+      "field": "chillHoursMinSpec",
+      "value": 200,
+      "scope": "species",
+      "quote": "For example, peach trees may require as little as 200 hours to as much as 1,000-plus hours.",
+      "note": "Hours below 45 °F (7.2 °C), across cultivars. Low-chill cultivars below this exist (see the Embrapa claim).",
+      "source": "ncsu-handbook-15"
+    },
+    {
+      "field": "candidate.chillHoursUpperOpenEnded",
+      "value": "1,000-plus hours",
+      "scope": "species",
+      "quote": "For example, peach trees may require as little as 200 hours to as much as 1,000-plus hours.",
+      "note": "Open-ended upper end of the cultivar range ('1,000-plus'), so not stored as chillHoursMaxSpec. Hours below 45 °F.",
+      "source": "ncsu-handbook-15"
+    },
+    {
+      "field": "pollination",
+      "value": "self",
+      "scope": "species",
+      "quote": "Some fruit trees, such as peaches and nectarines, are self-pollinating.",
+      "source": "ncsu-handbook-15"
+    },
+    {
+      "field": "pollination",
+      "value": "self",
+      "scope": "species",
+      "quote": "Peach trees are self-fertile, thus they do not need another tree to bear fruit.",
+      "source": "ucanr-marin-peach"
+    },
+    {
+      "field": "fruitingSeason",
+      "value": "Late October to late January in north-east Buenos Aires province, depending on cultivar.",
+      "scope": "species",
+      "region": "North-east Buenos Aires, Argentina",
+      "quote": "En el noreste de la provincia de Buenos Aires el espectro de cultivares adaptados a las condiciones agroecológicas de la región y disponible para el productor es amplio. La época de cosecha se extiende desde finales de octubre hasta finales de enero",
+      "source": "dini-2021-southern-cone"
+    },
+    {
+      "field": "candidate.fruitingMonths",
+      "value": {
+        "months": [10, 11, 12, 1, 2, 3]
+      },
+      "scope": "species",
+      "region": "Southern Uruguay",
+      "quote": "Estos grupos son: muy tempranos (octubre y noviembre), tempranos (diciembre), de estación (enero) y tardíos (febrero y marzo)",
+      "note": "Harvest groups of fresh-market peach cultivars, from very early to late.",
+      "source": "dini-2021-southern-cone"
+    },
+    {
+      "field": "candidate.fruitingMonths",
+      "value": {
+        "months": [12, 1, 2]
+      },
+      "scope": "species",
+      "region": "North Carolina, USA",
+      "quote": "Peaches 2 - 4 June to August",
+      "conversion": {
+        "kind": "hemisphere_shift",
+        "from": {
+          "months": [6, 7, 8]
+        }
+      },
+      "note": "Row of a harvest table (approximate harvest dates). Nectarines in the same table: May to July.",
+      "source": "ncsu-handbook-15"
+    },
+    {
+      "field": "candidate.yearsToFirstFruit",
+      "value": [2, 4],
+      "scope": "species",
+      "region": "North Carolina, USA",
+      "quote": "Peaches 2 - 4 June to August",
+      "note": "Column 'Years to harvest' of the handbook's harvest table.",
+      "source": "ncsu-handbook-15"
+    },
+    {
+      "field": "candidate.yearsToFirstFruit",
+      "value": "Third or fourth year",
+      "scope": "species",
+      "region": "South Carolina, USA",
+      "quote": "prune as little as possible until the tree becomes mature enough to fruit, usually in the third or fourth year.",
+      "source": "clemson-pruning"
+    },
+    {
+      "field": "candidate.yearsToFirstFruitFromSeed",
+      "value": "Four to five years",
+      "scope": "species",
+      "quote": "Seed-raised trees take four to five years to bear fruit",
+      "note": "General statement on a cultivar page.",
+      "source": "rhs-bonanza"
+    },
+    {
+      "field": "candidate.lifespanYears",
+      "value": 20,
+      "scope": "species",
+      "region": "Marin County, California, USA",
+      "quote": "The trees can live for up to 20 years and adapt very well to the Marin climate.",
+      "note": "Upper bound ('up to').",
+      "source": "ucanr-marin-peach"
+    },
+    {
+      "field": "pruningTiming",
+      "value": "winter-dormant",
+      "scope": "species",
+      "region": "South Carolina, USA",
+      "quote": "Pruning in late winter reduces the chance of winter injury and infection by the bacterial canker organism.",
+      "note": "The same page says not to prune from October to January (northern hemisphere) and adds a light summer pruning of vigorous inside shoots.",
+      "source": "clemson-pruning"
+    },
+    {
+      "field": "pruningTiming",
+      "value": "winter-dormant",
+      "scope": "species",
+      "region": "Argentina",
+      "quote": "Se realiza poda invernal con eventual complemento de poda verde, según el cultivar, sistemas de conducción y condiciones ambientales de la zona de cultivo",
+      "note": "Winter pruning, sometimes complemented by summer (green) pruning.",
+      "source": "dini-2021-southern-cone"
+    },
+    {
+      "field": "candidate.pruningMonths",
+      "value": {
+        "months": [8, 9]
+      },
+      "scope": "species",
+      "region": "South Carolina, USA",
+      "quote": "Prune in mid-February to early March.",
+      "conversion": {
+        "kind": "hemisphere_shift",
+        "from": {
+          "months": [2, 3]
+        }
+      },
+      "note": "Mid-February to early March in the source, so roughly mid-August to early September once shifted.",
+      "source": "clemson-pruning"
+    },
+    {
+      "field": "candidate.pruningStyle",
+      "value": "Open centre (vase)",
+      "scope": "species",
+      "quote": "Peaches are usually trained to an open-center system",
+      "source": "clemson-pruning"
+    },
+    {
+      "field": "candidate.pruningStyle",
+      "value": "Open centre (vase)",
+      "scope": "species",
+      "quote": "Open-Centered or Vase System-Peach, Nectarine, Plum With the open-center system, the leader is removed, leaving an open center",
+      "source": "ncsu-handbook-15"
+    },
+    {
+      "field": "candidate.pruningStyle",
+      "value": "Open vase (traditional in Argentina); central leader and multi-leader forms are also used",
+      "scope": "species",
+      "region": "Argentina",
+      "quote": "El sistema de conducción más comúnmente utilizado durante mucho tiempo en Argentina, aunque con variantes entre las distintas zonas productoras más tradicionales, fue el vaso abierto",
+      "note": "The article goes on to mention central-leader ('eje central') and multi-leader systems in newer orchards.",
+      "source": "dini-2021-southern-cone"
+    },
+    {
+      "field": "pruningNotes",
+      "value": "Fruit is borne on wood that grew during the previous season.",
+      "scope": "species",
+      "quote": "Peaches are produced on wood that grew during the previous season.",
+      "source": "clemson-pruning"
+    },
+    {
+      "field": "pruningNotes",
+      "value": "In the dormant season, prune out about 50% of last year's wood to thin the crop and keep shoot growth for future fruiting.",
+      "scope": "species",
+      "region": "Marin County, California, USA",
+      "quote": "Prune out 50% of last year’s wood to thin the crop and to ensure good shoot growth and fruiting potential for future years.",
+      "note": "Listed under the winter dormant season on the source page.",
+      "source": "ucanr-marin-peach"
+    },
+    {
+      "field": "pruningNotes",
+      "value": "Thinning out branches generally prevails over shortening them.",
+      "scope": "species",
+      "region": "Argentina",
+      "quote": "En términos generales, se tiende a que el raleo de ramas predomine sobre el acortamiento",
+      "source": "dini-2021-southern-cone"
+    },
+    {
+      "field": "candidate.maintainedHeightM",
+      "value": [2.4, 2.7],
+      "scope": "species",
+      "region": "South Carolina, USA",
+      "quote": "A height of 8 to 9 feet is preferred.",
+      "conversion": {
+        "kind": "ft_to_m",
+        "from": [8, 9]
+      },
+      "note": "Height a pruned fruiting tree is kept at, in the ground.",
+      "source": "clemson-pruning"
+    },
+    {
+      "field": "candidate.fruitThinning",
+      "value": "Thin by hand about four weeks after full bloom, leaving fruits about 6 inches apart.",
+      "scope": "species",
+      "quote": "Hand-thin the tree about four weeks after full bloom, spacing the peaches about 6 inches apart on the limb.",
+      "source": "clemson-pruning"
+    },
+    {
+      "field": "candidate.fruitThinning",
+      "value": "Thin fruits to about six inches apart when marble-sized.",
+      "scope": "species",
+      "quote": "Thin fruits to about six inches apart when marble-sized.",
+      "source": "ucanr-marin-peach"
+    },
+    {
+      "field": "fertilizerNotes",
+      "value": "Apply nitrogen in spring but not in excess (it can harm the fruit and attract pests); organic sources such as blood meal or alfalfa meal.",
+      "scope": "species",
+      "region": "Marin County, California, USA",
+      "quote": "Nitrogen should be applied in the spring, but not to excess as it can cause problems with the fruit and attract numerous pests. Use an organic fertilizer such as blood meal or alfalfa meal.",
+      "note": "fertilizerType left empty: the source names nitrogen and organic products, which does not map plainly to one enum value.",
+      "source": "ucanr-marin-peach"
+    },
+    {
+      "field": "candidate.fertilizingTiming",
+      "value": "Young trees: monthly, with organic nitrogen fertilizer, beginning April 1 (California, northern-hemisphere spring).",
+      "scope": "species",
+      "region": "Marin County, California, USA",
+      "quote": "Fertilize young trees monthly with organic nitrogen fertilizer beginning April 1.",
+      "note": "Start date and cadence for young trees, northern hemisphere; not shifted because it is text.",
+      "source": "ucanr-marin-peach"
+    },
+    {
+      "field": "candidate.fertilizingTiming",
+      "value": "Fertilize and irrigate just after harvest.",
+      "scope": "species",
+      "region": "Marin County, California, USA",
+      "quote": "Fertilize and irrigate just after harvest.",
+      "source": "ucanr-marin-peach"
+    },
+    {
+      "field": "candidate.winterBudKillTempC",
+      "value": -17.8,
+      "scope": "genus:Prunus",
+      "region": "North Carolina, USA",
+      "quote": "Midwinter temperatures of 0°F or below may kill some fruit buds on peaches, plums, cherries, and apricots and possibly result in tree injury.",
+      "conversion": {
+        "kind": "F_to_C",
+        "from": 0
+      },
+      "note": "Statement about peaches, plums, cherries and apricots together; dormant fruit buds in midwinter, partial kill (\"some\").",
+      "source": "ncsu-handbook-15"
+    },
+    {
+      "field": "candidate.frostSensitivity",
+      "value": "Very cold winters and late spring frosts often damage the buds and flowers.",
+      "scope": "species",
+      "quote": "Very cold winter temperatures and late spring frosts often cause significant damage to the buds/flowers of peaches.",
+      "source": "ncsu-toolbox"
+    },
+    {
+      "field": "candidate.propagation",
+      "value": "Grafted onto rootstocks; seedlings usually give fruit of inferior flavour.",
+      "scope": "species",
+      "quote": "Propagate by grafting onto rootstocks for fruit or can be propagated by seed, although the fruit from the seedlings is likely to be inferior in flavour to the parent.",
+      "source": "rhs-bonanza"
+    },
+    {
+      "field": "candidate.rootstocks",
+      "value": "Nemaguard and Nemared in western and northern Argentina; Cuaresmillo is the most widespread in central and littoral Argentina.",
+      "scope": "species",
+      "region": "Argentina",
+      "quote": "En las zonas productoras del oeste y norte del país predominan los portainjertos Nemaguard y Nemared, mientras que en la zona central y litoral argentino es el Cuaresmillo el portainjerto más difundido.",
+      "source": "dini-2021-southern-cone"
+    },
+    {
+      "field": "candidate.rootstocks",
+      "value": "'Lovell' and 'Halford'",
+      "scope": "species",
+      "region": "North Carolina piedmont, USA",
+      "quote": "'Lovell' and 'Halford' rootstocks work well for peaches in the NC piedmont.",
+      "source": "ncsu-handbook-15"
+    },
+    {
+      "field": "candidate.commonPests",
+      "value": "Mediterranean fruit fly (Ceratitis capitata) is the key pest in north-east Buenos Aires.",
+      "scope": "species",
+      "region": "North-east Buenos Aires, Argentina",
+      "quote": "La mosca de la fruta (Ceratitis capitata) es una plaga denominada «primaria» o «clave» principalmente en el noreste de la provincia de Buenos Aires.",
+      "source": "dini-2021-southern-cone"
+    },
+    {
+      "field": "candidate.commonPests",
+      "value": "Oriental fruit moth (Cydia molesta) is widespread in most producing areas.",
+      "scope": "species",
+      "region": "Argentina",
+      "quote": "La polilla del duraznero (Cydia molesta) es un insecto difundido en la mayoría de las zonas productoras.",
+      "source": "dini-2021-southern-cone"
+    },
+    {
+      "field": "candidate.commonPests",
+      "value": "Peach tree borer, plum curculio, oriental fruit moth, root nematodes, mites and aphids.",
+      "scope": "species",
+      "region": "North Carolina, USA",
+      "quote": "Subject to many pests such as peach tree borer, plum curculio, oriental fruit moth, root nematodes, mites, and aphids.",
+      "source": "ncsu-toolbox"
+    },
+    {
+      "field": "candidate.commonDiseases",
+      "value": "Brown rot (Monilinia fructicola and M. laxa) causes the greatest losses in humid growing areas.",
+      "scope": "species",
+      "region": "Argentina",
+      "quote": "La podredumbre morena (Monilinia fructicola y M. laxa) es la enfermedad que mayores daños económicos ocasiona en las zonas húmedas de cultivo del duraznero.",
+      "source": "dini-2021-southern-cone"
+    },
+    {
+      "field": "candidate.commonDiseases",
+      "value": "Peach leaf curl (Taphrina deformans) can destroy the first spring flush unless copper fungicide is applied just before bud break.",
+      "scope": "species",
+      "region": "Uruguay",
+      "quote": "El torque o rulo del duraznero (Taphrina deformans) es una enfermedad que puede ocasionar la destrucción de la primera brotación en la primavera, si no se realizan medidas de control adecuadas, mediante la aplicación de fungicidas cúpricos en el momento previo a la brotación.",
+      "source": "dini-2021-southern-cone"
+    },
+    {
+      "field": "candidate.commonDiseases",
+      "value": "Peach leaf curl and brown rot.",
+      "scope": "species",
+      "region": "Marin County, California, USA",
+      "quote": "Peach leaf curl and brown rot are common problems.",
+      "source": "ucanr-marin-peach"
+    },
+    {
+      "field": "candidate.varietyNotes",
+      "value": "Nectarines (var. nucipersica) are more susceptible to diseases than peaches and need a fuller spray program.",
+      "scope": "variety:nucipersica",
+      "region": "North Carolina, USA",
+      "quote": "Hairless nectarines are more susceptible to diseases than peaches so require a multipurpose fungicide and insecticide spray program.",
+      "note": "Nectarine (var. nucipersica).",
+      "source": "ncsu-handbook-15"
+    },
+    {
+      "field": "candidate.varietyNotes",
+      "value": "San José scale also attacks the fruit, mainly of nectarines, whose smooth skin lacks the fuzz that hinders the pest.",
+      "scope": "variety:nucipersica",
+      "region": "Uruguay",
+      "quote": "La escama o piojo de San José (Diaspidiotus perniciosus, =Quadraspidiotus perniciosus) es una plaga polífaga ... También ataca frutos, principalmente nectarinas que al no tener pilosidad carecen de la barrera que ella significa para el establecimiento de la plaga",
+      "note": "Nectarine (var. nucipersica).",
+      "source": "dini-2021-southern-cone"
+    },
+    {
+      "field": "candidate.floweringMonths",
+      "value": {
+        "months": [8, 9]
+      },
+      "scope": "group:INTA San Pedro home-orchard suggested peach cultivars",
+      "region": "North-east Buenos Aires, Argentina",
+      "quote": "Opedepe 01 al 15/08 13 al 25/11 Querandi INTA 25/08 al 10/09 18/11 al 05/12 Don Carlos INTA 18/08 al 05/09 05 al 17/12 Springcrest 26/08 al 15/09 17 al 23/11 June Gold 19/08 al 11/09 25/11 al 05/12 Flavorcrest 17/08 al 15/09 12 al 24/12 Forastero 17/08 al 05/09 15 al 25/12",
+      "note": "Bloom window across the seven peach cultivars the guide suggests (Opedepe, Querandí INTA, Don Carlos INTA, Springcrest, June Gold, Flavorcrest, Forastero); each row gives bloom dates, then ripening dates.",
+      "source": "inta-sanpedro-home-orchard"
+    },
+    {
+      "field": "candidate.fruitingMonths",
+      "value": {
+        "months": [11, 12]
+      },
+      "scope": "group:INTA San Pedro home-orchard suggested peach cultivars",
+      "region": "North-east Buenos Aires, Argentina",
+      "quote": "Opedepe 01 al 15/08 13 al 25/11 Querandi INTA 25/08 al 10/09 18/11 al 05/12 Don Carlos INTA 18/08 al 05/09 05 al 17/12 Springcrest 26/08 al 15/09 17 al 23/11 June Gold 19/08 al 11/09 25/11 al 05/12 Flavorcrest 17/08 al 15/09 12 al 24/12 Forastero 17/08 al 05/09 15 al 25/12",
+      "note": "Ripening window across the same seven suggested cultivars; other cultivars at the same station ripen from late October to early March.",
+      "source": "inta-sanpedro-home-orchard"
+    },
+    {
+      "field": "pruningTiming",
+      "value": "winter-dormant",
+      "scope": "species",
+      "region": "North-east Buenos Aires, Argentina",
+      "quote": "Para el caso de duraznero, ciruelo, damasco, realizarlo durante el receso invernal y anualmente.",
+      "note": "Pruning every year during winter dormancy.",
+      "source": "inta-sanpedro-home-orchard"
+    },
+    {
+      "field": "candidate.pruningStyle",
+      "value": "Open vase",
+      "scope": "species",
+      "region": "North-east Buenos Aires, Argentina",
+      "quote": "La forma de conducción más difundida para nuestra zona se denomina VASO",
+      "source": "inta-sanpedro-home-orchard"
+    },
+    {
+      "field": "candidate.plantingTime",
+      "value": "In full winter dormancy.",
+      "scope": "species",
+      "region": "North-east Buenos Aires, Argentina",
+      "quote": "La época de plantación sugerida depende de la especie. Para cítricos, cuando pasó la época invernal y para duraznero en pleno receso invernal",
+      "source": "inta-sanpedro-home-orchard"
+    },
+    {
+      "field": "candidate.frostSensitivity",
+      "value": "Needs to accumulate low temperatures during winter dormancy, but is sensitive to low temperatures once flowering and bud break restart.",
+      "scope": "species",
+      "region": "North-east Buenos Aires, Argentina",
+      "quote": "El duraznero requiere acumular bajas temperaturas durante la época de reposo invernal, pero luego, al reiniciar un nuevo período de floración y brotación, es sensible a las bajas temperaturas.",
+      "source": "inta-sanpedro-home-orchard"
+    },
+    {
+      "field": "candidate.commonPests",
+      "value": "Oriental fruit moth (\"gusano del brote\") and fruit fly are among the most important peach pests of the area.",
+      "scope": "species",
+      "region": "North-east Buenos Aires, Argentina",
+      "quote": "Gusano del brote DURAZNERO Junto a la mosca de los frutos constituye una de las plagas más importantes de nuestra zona.",
+      "source": "inta-sanpedro-home-orchard"
+    },
+    {
+      "field": "candidate.sprayCalendar",
+      "value": "Autumn at leaf fall: copper. Winter after pruning: copper plus winter mineral oil, Bordeaux mixture or lime sulphur. Early spring: copper before buds open, then sulphur from swollen bud. Before harvest: monitor and control fruit fly.",
+      "scope": "species",
+      "region": "North-east Buenos Aires, Argentina",
+      "quote": "Otoño: A la caída de hojas aplicar algún producto a base de cobre para prevenir las principales enfermedades Invierno: luego de la poda aplicar cobre más aceite mineral de invierno o caldo bordelés o polisulfuro de calcio. ... Inicio primavera: cobre (antes apertura yemas), luego azufre para prevenir enfermedades desde botón hinchado en adelante. ... Previo a la cosecha de frutas y antes de su cambio de color ¡atención! con la mosca de los frutos.",
+      "note": "Home-orchard spray calendar for peach.",
+      "source": "inta-sanpedro-home-orchard"
+    },
+    {
+      "field": "pruningNotes",
+      "value": "Fruit buds sit on one-year-old shoots. Yearly pruning renews fruiting shoots: thin damaged, weak, badly placed or crowded shoots and shorten the rest moderately; very heavy pruning reduces flowering and weakens the tree.",
+      "scope": "species",
+      "region": "San Pedro, Buenos Aires, Argentina",
+      "quote": "Las yemas fructíferas se ubican sobre la rama de un año de edad, son redondeadas y de mayor tamaño que las vegetativas. ... La poda anual produce la renovación de las ramas fructíferas. El raleo de ramas dañadas, débiles y de aquellas mal ubicadas o encimadas permite aclarar la copa. El acortamiento moderado de las ramas restantes (Fig. 6.b)permite la formación de nuevos tallos que van a fructificar al año siguiente. Una poda muy intensa reduce la cantidad de flores y debilita la planta.",
+      "source": "inta-sanpedro-pruning"
+    },
+    {
+      "field": "fertilizerNotes",
+      "value": "Peaches and nectarines need nitrogen every year, even if only a minimal dose; heavy nitrogen has more drawbacks than benefits.",
+      "scope": "species",
+      "region": "Alto Valle, Río Negro, Argentina",
+      "quote": "Mientras que en los frutales de pepita a veces se puede prescindir del N, en duraznos y nectarinas es necesario fertilizar todos los años, aunque más no sea con dosis mínimas. ... En durazneros y nectarinas -por ejemplo- la fertilización fuerte con N tiene más desventajas que puntos a favor.",
+      "source": "inta-altovalle-nutrition"
+    },
+    {
+      "field": "candidate.fertilizingTiming",
+      "value": "Split nitrogen into at least two applications.",
+      "scope": "species",
+      "region": "Alto Valle, Río Negro, Argentina",
+      "quote": "La mejor manera de fertilizar con N duraznos, nectarinas y ciruelos, es dividir en no menos de dos oportunidades la cantidad de fertilizante.",
+      "source": "inta-altovalle-nutrition"
+    },
+    {
+      "field": "candidate.ironChlorosisSusceptibility",
+      "value": "Peaches and nectarines are the most susceptible fruit trees to iron chlorosis; early varieties more than late ones.",
+      "scope": "species",
+      "region": "Alto Valle, Río Negro, Argentina",
+      "quote": "Entre los frutales existe un orden de susceptibilidad que parte de duraznos y nectarinas, siguiendo por peral, kiwi, cerezo, ciruelo, damasco y manzano, que es considerado como el más tolerante ... En duraznero, también se observa que las variedades tempranas son mucho más susceptibles a la clorosis férrica que las tardías.",
+      "note": "Relevant to alkaline or calcareous potting mixes.",
+      "source": "inta-altovalle-nutrition"
+    },
+    {
+      "field": "candidate.fertilizingTiming",
+      "value": "Potassium in autumn or at the end of winter, when roots grow actively.",
+      "scope": "species",
+      "region": "Alto Valle, Río Negro, Argentina",
+      "quote": "Debido al elevado consumo de K por parte de los durazneros y nectarines es importante aplicarlo en el otoño o a la salida del invierno",
+      "source": "inta-altovalle-stonefruit"
+    },
+    {
+      "field": "candidate.waterloggingTolerance",
+      "value": "Low: much more sensitive to excess water than apple and pear; needs deep, well-drained soil.",
+      "scope": "species",
+      "region": "Alto Valle, Río Negro, Argentina",
+      "quote": "En especial, el duraznero, es un cultivo más exigente en suelos (suelos profundos sin limitaciones de capas freáticas cercanas a la superficie) y marcadamente más sensible al exceso de agua que el manzano y el peral.",
+      "note": "Relevant to pot drainage.",
+      "source": "inta-altovalle-stonefruit"
+    },
+    {
+      "field": "candidate.varietyNotes",
+      "value": "Thrips can badly damage nectarines, whose fruit skin is more sensitive.",
+      "scope": "variety:nucipersica",
+      "region": "Alto Valle, Río Negro, Argentina",
+      "quote": "Trips: esta es una plaga que pueden provocar graves daños a los frutales de carozo, especialmente a los nectarines cuyo fruto es de piel más sensible.",
+      "source": "inta-altovalle-stonefruit"
+    },
+    {
+      "field": "candidate.pinkBudKillTempC",
+      "value": -3.9,
+      "scope": "species",
+      "region": "Brazil",
+      "quote": "A flor, na fase de botão rosa, pode resistir até -3,9°C, quando aberta, até -2,5°C e o frutinho recém-formado, até -1,6°C.",
+      "source": "embrapa-peach-climate"
+    },
+    {
+      "field": "candidate.flowerKillTempC",
+      "value": -2.5,
+      "scope": "species",
+      "region": "Brazil",
+      "quote": "A flor, na fase de botão rosa, pode resistir até -3,9°C, quando aberta, até -2,5°C e o frutinho recém-formado, até -1,6°C.",
+      "note": "Open flower.",
+      "source": "embrapa-peach-climate"
+    },
+    {
+      "field": "candidate.fruitInjuryTempC",
+      "value": -1.6,
+      "scope": "species",
+      "region": "Brazil",
+      "quote": "A flor, na fase de botão rosa, pode resistir até -3,9°C, quando aberta, até -2,5°C e o frutinho recém-formado, até -1,6°C.",
+      "note": "Newly formed fruitlet.",
+      "source": "embrapa-peach-climate"
+    },
+    {
+      "field": "candidate.typicalChillHoursRange",
+      "value": [600, 1000],
+      "scope": "group:most cultivars in temperate-climate regions",
+      "region": "Brazil",
+      "quote": "A grande maioria das cultivares de pessegueiro, em regiões de clima temperado, requer de 600 a 1000 horas de frio (abaixo de 7,2ºC) para florescer e enfolhar normalmente.",
+      "note": "Typical range for most temperate-region cultivars, not a species minimum; the next sentence on the page says cultivars needing under 100 hours exist. Hours below 7.2 °C.",
+      "source": "embrapa-peach-climate"
+    },
+    {
+      "field": "candidate.floweringMonths",
+      "value": {
+        "months": [6, 7, 8, 9]
+      },
+      "scope": "species",
+      "region": "Brazil",
+      "quote": "De acordo com a cultivar e a região, o pessegueiro floresce de junho a setembro",
+      "note": "Across Brazilian growing regions, including subtropical ones.",
+      "source": "embrapa-peach-climate"
+    }
+  ]
+}
